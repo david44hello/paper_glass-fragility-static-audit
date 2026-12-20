@@ -1,0 +1,778 @@
+{
+  "inorg47_sha256": "c6929fd12999ab2f7424d2951c553379e8a16707beaef09b64b418084dfd1eac",
+  "mol6_sha256": "dbfa64d75f3e606621cf9ba31a324d0d231f292b608a1f6abd9ca09198d52b6d",
+  "ckn_inter_cleanroom": {
+    "n_atoms": 179,
+    "n_internal_stripped": 228,
+    "n_inter_modes": 298,
+    "R_H_inter": 0.4086,
+    "LamH05_inter": 2.4861,
+    "var_ln_H_inter": 1.5569
+  },
+  "se_inter_cleanroom": {
+    "n_atoms": 180,
+    "n_internal_stripped": 180,
+    "n_inter_modes": 353,
+    "R_H_inter": 0.41287,
+    "LamH05_inter": 2.1294,
+    "var_ln_H_inter": 1.3369
+  },
+  "dyre_7class_n52_power": {
+    "n": 52,
+    "A_full": 27.1992,
+    "beta_full": 1.0558,
+    "glob_r_logm": 0.8107,
+    "glob_r_m": 0.7925,
+    "glob_rho": 0.8064,
+    "glob_p_rho": 5.416e-13,
+    "lobco_r_logm": 0.7868,
+    "lobco_p_r": 4.665e-12,
+    "lobco_r_m": 0.7632,
+    "lobco_rho": 0.7995,
+    "lobco_p_rho": 1.188e-12,
+    "lobco_mre_pct": 17.4,
+    "per_class": {
+      "chalcogenide": {
+        "n": 5,
+        "exp_med": 35.0,
+        "pred_med": 38.19,
+        "bias_pct": 9.1,
+        "mre_pct": 17.0,
+        "within_rho": 0.205
+      },
+      "covalent_oxide": {
+        "n": 5,
+        "exp_med": 20.0,
+        "pred_med": 30.77,
+        "bias_pct": 53.8,
+        "mre_pct": 52.3,
+        "within_rho": -0.447
+      },
+      "ionic_halide": {
+        "n": 3,
+        "exp_med": 30.0,
+        "pred_med": 33.17,
+        "bias_pct": 10.6,
+        "mre_pct": 14.3,
+        "within_rho": 1.0
+      },
+      "metallic": {
+        "n": 13,
+        "exp_med": 52.0,
+        "pred_med": 48.41,
+        "bias_pct": -6.9,
+        "mre_pct": 17.9,
+        "within_rho": 0.124
+      },
+      "modified_oxide": {
+        "n": 16,
+        "exp_med": 54.5,
+        "pred_med": 49.45,
+        "bias_pct": -9.3,
+        "mre_pct": 16.9,
+        "within_rho": 0.229
+      },
+      "molecular": {
+        "n": 6,
+        "exp_med": 89.5,
+        "pred_med": 88.91,
+        "bias_pct": -0.7,
+        "mre_pct": 16.1,
+        "within_rho": 0.314
+      },
+      "phase_change": {
+        "n": 4,
+        "exp_med": 97.5,
+        "pred_med": 64.59,
+        "bias_pct": -33.8,
+        "mre_pct": 33.5,
+        "within_rho": -0.8
+      }
+    }
+  },
+  "dyre_7class_n52_linear_1param": {
+    "n": 52,
+    "A_full": 27.4059,
+    "beta_full": 1.0,
+    "glob_r_logm": 0.8094,
+    "glob_r_m": 0.7933,
+    "glob_rho": 0.8064,
+    "glob_p_rho": 5.416e-13,
+    "lobco_r_logm": 0.7961,
+    "lobco_p_r": 1.733e-12,
+    "lobco_r_m": 0.7795,
+    "lobco_rho": 0.801,
+    "lobco_p_rho": 9.991e-13,
+    "lobco_mre_pct": 18.1,
+    "per_class": {
+      "chalcogenide": {
+        "n": 5,
+        "exp_med": 35.0,
+        "pred_med": 38.73,
+        "bias_pct": 10.6,
+        "mre_pct": 18.1,
+        "within_rho": 0.205
+      },
+      "covalent_oxide": {
+        "n": 5,
+        "exp_med": 20.0,
+        "pred_med": 30.3,
+        "bias_pct": 51.5,
+        "mre_pct": 50.0,
+        "within_rho": -0.447
+      },
+      "ionic_halide": {
+        "n": 3,
+        "exp_med": 30.0,
+        "pred_med": 34.17,
+        "bias_pct": 13.9,
+        "mre_pct": 13.9,
+        "within_rho": 1.0
+      },
+      "metallic": {
+        "n": 13,
+        "exp_med": 52.0,
+        "pred_med": 48.31,
+        "bias_pct": -7.1,
+        "mre_pct": 18.1,
+        "within_rho": 0.124
+      },
+      "modified_oxide": {
+        "n": 16,
+        "exp_med": 54.5,
+        "pred_med": 49.13,
+        "bias_pct": -9.9,
+        "mre_pct": 17.1,
+        "within_rho": 0.229
+      },
+      "molecular": {
+        "n": 6,
+        "exp_med": 89.5,
+        "pred_med": 83.76,
+        "bias_pct": -6.4,
+        "mre_pct": 16.2,
+        "within_rho": 0.314
+      },
+      "phase_change": {
+        "n": 4,
+        "exp_med": 97.5,
+        "pred_med": 64.83,
+        "bias_pct": -33.5,
+        "mre_pct": 33.3,
+        "within_rho": -0.8
+      }
+    }
+  },
+  "dyre_7class_n53_power": {
+    "n": 53,
+    "A_full": 28.9606,
+    "beta_full": 0.8773,
+    "glob_r_logm": 0.7092,
+    "glob_r_m": 0.7186,
+    "glob_rho": 0.7418,
+    "glob_p_rho": 2.091e-10,
+    "lobco_r_logm": 0.6541,
+    "lobco_p_r": 1.088e-07,
+    "lobco_r_m": 0.6809,
+    "lobco_rho": 0.7317,
+    "lobco_p_rho": 4.867e-10,
+    "lobco_mre_pct": 19.2,
+    "per_class": {
+      "chalcogenide": {
+        "n": 6,
+        "exp_med": 35.5,
+        "pred_med": 37.23,
+        "bias_pct": 4.9,
+        "mre_pct": 18.6,
+        "within_rho": -0.319
+      },
+      "covalent_oxide": {
+        "n": 5,
+        "exp_med": 20.0,
+        "pred_med": 35.44,
+        "bias_pct": 77.2,
+        "mre_pct": 75.7,
+        "within_rho": -0.447
+      },
+      "ionic_halide": {
+        "n": 3,
+        "exp_med": 30.0,
+        "pred_med": 36.47,
+        "bias_pct": 21.6,
+        "mre_pct": 21.6,
+        "within_rho": 1.0
+      },
+      "metallic": {
+        "n": 13,
+        "exp_med": 52.0,
+        "pred_med": 49.75,
+        "bias_pct": -4.3,
+        "mre_pct": 15.7,
+        "within_rho": 0.124
+      },
+      "modified_oxide": {
+        "n": 16,
+        "exp_med": 54.5,
+        "pred_med": 50.73,
+        "bias_pct": -6.9,
+        "mre_pct": 14.6,
+        "within_rho": 0.229
+      },
+      "molecular": {
+        "n": 6,
+        "exp_med": 89.5,
+        "pred_med": 78.6,
+        "bias_pct": -12.2,
+        "mre_pct": 18.9,
+        "within_rho": 0.314
+      },
+      "phase_change": {
+        "n": 4,
+        "exp_med": 97.5,
+        "pred_med": 61.98,
+        "bias_pct": -36.4,
+        "mre_pct": 36.2,
+        "within_rho": -0.8
+      }
+    }
+  },
+  "dyre_7class_n53_linear_1param": {
+    "n": 53,
+    "A_full": 28.5748,
+    "beta_full": 1.0,
+    "glob_r_logm": 0.7143,
+    "glob_r_m": 0.7229,
+    "glob_rho": 0.7418,
+    "glob_p_rho": 2.091e-10,
+    "lobco_r_logm": 0.702,
+    "lobco_p_r": 4.726e-09,
+    "lobco_r_m": 0.7101,
+    "lobco_rho": 0.7376,
+    "lobco_p_rho": 2.981e-10,
+    "lobco_mre_pct": 16.9,
+    "per_class": {
+      "chalcogenide": {
+        "n": 6,
+        "exp_med": 35.5,
+        "pred_med": 37.81,
+        "bias_pct": 6.5,
+        "mre_pct": 18.5,
+        "within_rho": -0.319
+      },
+      "covalent_oxide": {
+        "n": 5,
+        "exp_med": 20.0,
+        "pred_med": 30.96,
+        "bias_pct": 54.8,
+        "mre_pct": 53.2,
+        "within_rho": -0.447
+      },
+      "ionic_halide": {
+        "n": 3,
+        "exp_med": 30.0,
+        "pred_med": 35.0,
+        "bias_pct": 16.7,
+        "mre_pct": 16.7,
+        "within_rho": 1.0
+      },
+      "metallic": {
+        "n": 13,
+        "exp_med": 52.0,
+        "pred_med": 50.16,
+        "bias_pct": -3.5,
+        "mre_pct": 15.0,
+        "within_rho": 0.124
+      },
+      "modified_oxide": {
+        "n": 16,
+        "exp_med": 54.5,
+        "pred_med": 51.2,
+        "bias_pct": -6.1,
+        "mre_pct": 14.4,
+        "within_rho": 0.229
+      },
+      "molecular": {
+        "n": 6,
+        "exp_med": 89.5,
+        "pred_med": 87.03,
+        "bias_pct": -2.8,
+        "mre_pct": 16.8,
+        "within_rho": 0.314
+      },
+      "phase_change": {
+        "n": 4,
+        "exp_med": 97.5,
+        "pred_med": 67.13,
+        "bias_pct": -31.1,
+        "mre_pct": 30.9,
+        "within_rho": -0.8
+      }
+    }
+  },
+  "ablation_7class_n52": {
+    "FULL_Psi_univ (R_H * sig / Z)": {
+      "n": 52,
+      "A_full": 27.1992,
+      "beta_full": 1.0558,
+      "glob_r_logm": 0.8107,
+      "glob_r_m": 0.7925,
+      "glob_rho": 0.8064,
+      "glob_p_rho": 5.416e-13,
+      "lobco_r_logm": 0.7868,
+      "lobco_p_r": 4.665e-12,
+      "lobco_r_m": 0.7632,
+      "lobco_rho": 0.7995,
+      "lobco_p_rho": 1.188e-12,
+      "lobco_mre_pct": 17.4,
+      "per_class": {
+        "chalcogenide": {
+          "n": 5,
+          "exp_med": 35.0,
+          "pred_med": 38.19,
+          "bias_pct": 9.1,
+          "mre_pct": 17.0,
+          "within_rho": 0.205
+        },
+        "covalent_oxide": {
+          "n": 5,
+          "exp_med": 20.0,
+          "pred_med": 30.77,
+          "bias_pct": 53.8,
+          "mre_pct": 52.3,
+          "within_rho": -0.447
+        },
+        "ionic_halide": {
+          "n": 3,
+          "exp_med": 30.0,
+          "pred_med": 33.17,
+          "bias_pct": 10.6,
+          "mre_pct": 14.3,
+          "within_rho": 1.0
+        },
+        "metallic": {
+          "n": 13,
+          "exp_med": 52.0,
+          "pred_med": 48.41,
+          "bias_pct": -6.9,
+          "mre_pct": 17.9,
+          "within_rho": 0.124
+        },
+        "modified_oxide": {
+          "n": 16,
+          "exp_med": 54.5,
+          "pred_med": 49.45,
+          "bias_pct": -9.3,
+          "mre_pct": 16.9,
+          "within_rho": 0.229
+        },
+        "molecular": {
+          "n": 6,
+          "exp_med": 89.5,
+          "pred_med": 88.91,
+          "bias_pct": -0.7,
+          "mre_pct": 16.1,
+          "within_rho": 0.314
+        },
+        "phase_change": {
+          "n": 4,
+          "exp_med": 97.5,
+          "pred_med": 64.59,
+          "bias_pct": -33.8,
+          "mre_pct": 33.5,
+          "within_rho": -0.8
+        }
+      }
+    },
+    "ABL_drop_R_H (sig / Z)": {
+      "n": 52,
+      "A_full": 7.4124,
+      "beta_full": 1.2443,
+      "glob_r_logm": 0.7682,
+      "glob_r_m": 0.7807,
+      "glob_rho": 0.7492,
+      "glob_p_rho": 1.67e-10,
+      "lobco_r_logm": 0.6986,
+      "lobco_p_r": 8.507e-09,
+      "lobco_r_m": 0.7208,
+      "lobco_rho": 0.6844,
+      "lobco_p_rho": 2.219e-08,
+      "lobco_mre_pct": 21.5,
+      "per_class": {
+        "chalcogenide": {
+          "n": 5,
+          "exp_med": 35.0,
+          "pred_med": 38.82,
+          "bias_pct": 10.9,
+          "mre_pct": 21.2,
+          "within_rho": -0.308
+        },
+        "covalent_oxide": {
+          "n": 5,
+          "exp_med": 20.0,
+          "pred_med": 37.17,
+          "bias_pct": 85.8,
+          "mre_pct": 59.3,
+          "within_rho": -0.671
+        },
+        "ionic_halide": {
+          "n": 3,
+          "exp_med": 30.0,
+          "pred_med": 32.07,
+          "bias_pct": 6.9,
+          "mre_pct": 16.3,
+          "within_rho": 1.0
+        },
+        "metallic": {
+          "n": 13,
+          "exp_med": 52.0,
+          "pred_med": 37.78,
+          "bias_pct": -27.3,
+          "mre_pct": 23.2,
+          "within_rho": 0.374
+        },
+        "modified_oxide": {
+          "n": 16,
+          "exp_med": 54.5,
+          "pred_med": 58.4,
+          "bias_pct": 7.2,
+          "mre_pct": 17.9,
+          "within_rho": 0.024
+        },
+        "molecular": {
+          "n": 6,
+          "exp_med": 89.5,
+          "pred_med": 81.31,
+          "bias_pct": -9.2,
+          "mre_pct": 19.5,
+          "within_rho": 0.143
+        },
+        "phase_change": {
+          "n": 4,
+          "exp_med": 97.5,
+          "pred_med": 70.11,
+          "bias_pct": -28.1,
+          "mre_pct": 27.8,
+          "within_rho": -0.8
+        }
+      }
+    },
+    "ABL_drop_1_over_Z (R_H * sig)": {
+      "n": 52,
+      "A_full": 11.5838,
+      "beta_full": 0.5409,
+      "glob_r_logm": 0.6291,
+      "glob_r_m": 0.476,
+      "glob_rho": 0.4858,
+      "glob_p_rho": 0.0002618,
+      "lobco_r_logm": 0.4328,
+      "lobco_p_r": 0.001353,
+      "lobco_r_m": 0.223,
+      "lobco_rho": 0.4468,
+      "lobco_p_rho": 0.0008988,
+      "lobco_mre_pct": 28.4,
+      "per_class": {
+        "chalcogenide": {
+          "n": 5,
+          "exp_med": 35.0,
+          "pred_med": 32.98,
+          "bias_pct": -5.8,
+          "mre_pct": 10.6,
+          "within_rho": -0.154
+        },
+        "covalent_oxide": {
+          "n": 5,
+          "exp_med": 20.0,
+          "pred_med": 34.29,
+          "bias_pct": 71.4,
+          "mre_pct": 65.4,
+          "within_rho": -0.447
+        },
+        "ionic_halide": {
+          "n": 3,
+          "exp_med": 30.0,
+          "pred_med": 32.09,
+          "bias_pct": 7.0,
+          "mre_pct": 7.0,
+          "within_rho": 1.0
+        },
+        "metallic": {
+          "n": 13,
+          "exp_med": 52.0,
+          "pred_med": 86.66,
+          "bias_pct": 66.6,
+          "mre_pct": 68.6,
+          "within_rho": -0.432
+        },
+        "modified_oxide": {
+          "n": 16,
+          "exp_med": 54.5,
+          "pred_med": 48.45,
+          "bias_pct": -11.1,
+          "mre_pct": 17.6,
+          "within_rho": 0.322
+        },
+        "molecular": {
+          "n": 6,
+          "exp_med": 89.5,
+          "pred_med": 58.9,
+          "bias_pct": -34.2,
+          "mre_pct": 32.9,
+          "within_rho": -0.143
+        },
+        "phase_change": {
+          "n": 4,
+          "exp_med": 97.5,
+          "pred_med": 47.64,
+          "bias_pct": -51.1,
+          "mre_pct": 50.9,
+          "within_rho": -0.4
+        }
+      }
+    },
+    "ABL_drop_sig (R_H / Z)": {
+      "n": 52,
+      "A_full": 8.8979,
+      "beta_full": -0.4615,
+      "glob_r_logm": 0.1802,
+      "glob_r_m": 0.0072,
+      "glob_rho": -0.2376,
+      "glob_p_rho": 0.0899,
+      "lobco_r_logm": -0.1389,
+      "lobco_p_r": 0.326,
+      "lobco_r_m": -0.2115,
+      "lobco_rho": -0.2181,
+      "lobco_p_rho": 0.1204,
+      "lobco_mre_pct": 38.0,
+      "per_class": {
+        "chalcogenide": {
+          "n": 5,
+          "exp_med": 35.0,
+          "pred_med": 41.27,
+          "bias_pct": 17.9,
+          "mre_pct": 16.7,
+          "within_rho": -0.667
+        },
+        "covalent_oxide": {
+          "n": 5,
+          "exp_med": 20.0,
+          "pred_med": 50.9,
+          "bias_pct": 154.5,
+          "mre_pct": 151.8,
+          "within_rho": 0.447
+        },
+        "ionic_halide": {
+          "n": 3,
+          "exp_med": 30.0,
+          "pred_med": 42.03,
+          "bias_pct": 40.1,
+          "mre_pct": 50.7,
+          "within_rho": 0.5
+        },
+        "metallic": {
+          "n": 13,
+          "exp_med": 52.0,
+          "pred_med": 80.11,
+          "bias_pct": 54.1,
+          "mre_pct": 48.5,
+          "within_rho": -0.118
+        },
+        "modified_oxide": {
+          "n": 16,
+          "exp_med": 54.5,
+          "pred_med": 48.04,
+          "bias_pct": -11.8,
+          "mre_pct": 17.5,
+          "within_rho": 0.279
+        },
+        "molecular": {
+          "n": 6,
+          "exp_med": 89.5,
+          "pred_med": 41.71,
+          "bias_pct": -53.4,
+          "mre_pct": 52.9,
+          "within_rho": -0.371
+        },
+        "phase_change": {
+          "n": 4,
+          "exp_med": 97.5,
+          "pred_med": 38.47,
+          "bias_pct": -60.5,
+          "mre_pct": 60.6,
+          "within_rho": 0.4
+        }
+      }
+    },
+    "SINGLE_R_H_only": {
+      "n": 52,
+      "A_full": 192.3149,
+      "beta_full": 1.7698,
+      "glob_r_logm": 0.4597,
+      "glob_r_m": 0.3645,
+      "glob_rho": 0.4457,
+      "glob_p_rho": 0.0009287,
+      "lobco_r_logm": 0.1747,
+      "lobco_p_r": 0.2153,
+      "lobco_r_m": 0.0804,
+      "lobco_rho": 0.2424,
+      "lobco_p_rho": 0.08337,
+      "lobco_mre_pct": 37.5,
+      "per_class": {
+        "chalcogenide": {
+          "n": 5,
+          "exp_med": 35.0,
+          "pred_med": 45.29,
+          "bias_pct": 29.4,
+          "mre_pct": 32.5,
+          "within_rho": 0.616
+        },
+        "covalent_oxide": {
+          "n": 5,
+          "exp_med": 20.0,
+          "pred_med": 41.62,
+          "bias_pct": 108.1,
+          "mre_pct": 91.6,
+          "within_rho": -0.671
+        },
+        "ionic_halide": {
+          "n": 3,
+          "exp_med": 30.0,
+          "pred_med": 45.84,
+          "bias_pct": 52.8,
+          "mre_pct": 52.8,
+          "within_rho": 1.0
+        },
+        "metallic": {
+          "n": 13,
+          "exp_med": 52.0,
+          "pred_med": 82.23,
+          "bias_pct": 58.1,
+          "mre_pct": 79.6,
+          "within_rho": -0.459
+        },
+        "modified_oxide": {
+          "n": 16,
+          "exp_med": 54.5,
+          "pred_med": 38.3,
+          "bias_pct": -29.7,
+          "mre_pct": 26.5,
+          "within_rho": 0.434
+        },
+        "molecular": {
+          "n": 6,
+          "exp_med": 89.5,
+          "pred_med": 52.38,
+          "bias_pct": -41.5,
+          "mre_pct": 34.1,
+          "within_rho": 0.029
+        },
+        "phase_change": {
+          "n": 4,
+          "exp_med": 97.5,
+          "pred_med": 44.0,
+          "bias_pct": -54.9,
+          "mre_pct": 54.6,
+          "within_rho": -0.4
+        }
+      }
+    },
+    "SINGLE_sig_only": {
+      "n": 52,
+      "A_full": 4.6407,
+      "beta_full": 0.6667,
+      "glob_r_logm": 0.6433,
+      "glob_r_m": 0.4908,
+      "glob_rho": 0.4501,
+      "glob_p_rho": 0.0008133,
+      "lobco_r_logm": 0.4791,
+      "lobco_p_r": 0.0003266,
+      "lobco_r_m": 0.2737,
+      "lobco_rho": 0.4081,
+      "lobco_p_rho": 0.002674,
+      "lobco_mre_pct": 27.9,
+      "per_class": {
+        "chalcogenide": {
+          "n": 5,
+          "exp_med": 35.0,
+          "pred_med": 31.75,
+          "bias_pct": -9.3,
+          "mre_pct": 13.2,
+          "within_rho": -0.308
+        },
+        "covalent_oxide": {
+          "n": 5,
+          "exp_med": 20.0,
+          "pred_med": 34.32,
+          "bias_pct": 71.6,
+          "mre_pct": 65.0,
+          "within_rho": -0.447
+        },
+        "ionic_halide": {
+          "n": 3,
+          "exp_med": 30.0,
+          "pred_med": 29.73,
+          "bias_pct": -0.9,
+          "mre_pct": 5.5,
+          "within_rho": 1.0
+        },
+        "metallic": {
+          "n": 13,
+          "exp_med": 52.0,
+          "pred_med": 78.23,
+          "bias_pct": 50.4,
+          "mre_pct": 48.5,
+          "within_rho": -0.272
+        },
+        "modified_oxide": {
+          "n": 16,
+          "exp_med": 54.5,
+          "pred_med": 52.66,
+          "bias_pct": -3.4,
+          "mre_pct": 20.7,
+          "within_rho": 0.285
+        },
+        "molecular": {
+          "n": 6,
+          "exp_med": 89.5,
+          "pred_med": 59.35,
+          "bias_pct": -33.7,
+          "mre_pct": 33.9,
+          "within_rho": -0.543
+        },
+        "phase_change": {
+          "n": 4,
+          "exp_med": 97.5,
+          "pred_med": 47.69,
+          "bias_pct": -51.1,
+          "mre_pct": 49.8,
+          "within_rho": -0.4
+        }
+      }
+    }
+  },
+  "boot_perm_n52": {
+    "beta_est": 1.0558,
+    "beta_ci95": [
+      0.7709,
+      1.5499
+    ],
+    "A_linear_est": 27.4059,
+    "gamma_G_coeff_A_over_16": 1.7129,
+    "glob_r_ci95": [
+      0.7201,
+      0.8799
+    ],
+    "glob_rho_ci95": [
+      0.6615,
+      0.8842
+    ],
+    "p_perm_lobco_linear_10k": 0.0001,
+    "p_perm_lobco_power_10k": 0.0001
+  },
+  "cross_umlip_psi_invariance": {
+    "n_common": 13,
+    "R_H_r": 0.9909,
+    "R_H_rho": 0.967,
+    "Psi_univ_r": -0.1888,
+    "Psi_univ_rho": -0.3462
+  }
+}

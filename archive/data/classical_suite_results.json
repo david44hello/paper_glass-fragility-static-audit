@@ -1,0 +1,2039 @@
+{
+  "elapsed_s": 1256.1,
+  "n_systems": 14,
+  "n_valid_m": 14,
+  "cross_family_correlations_vs_m_MD": {
+    "sk10_sk50": {
+      "spearman_rho": -0.1872,
+      "spearman_p": 0.5216,
+      "pearson_r": -0.1638,
+      "pearson_p": 0.5758
+    },
+    "var_ln_H": {
+      "spearman_rho": 0.4019,
+      "spearman_p": 0.1543,
+      "pearson_r": 0.0821,
+      "pearson_p": 0.7803
+    },
+    "lambda_dw_H": {
+      "spearman_rho": 0.4763,
+      "spearman_p": 0.08515,
+      "pearson_r": 0.1449,
+      "pearson_p": 0.6211
+    },
+    "lambda_dw_H05": {
+      "spearman_rho": 0.2946,
+      "spearman_p": 0.3066,
+      "pearson_r": 0.0434,
+      "pearson_p": 0.883
+    },
+    "w10_w50": {
+      "spearman_rho": -0.1872,
+      "spearman_p": 0.5216,
+      "pearson_r": -0.1658,
+      "pearson_p": 0.571
+    },
+    "var_ln_D": {
+      "spearman_rho": 0.3661,
+      "spearman_p": 0.1979,
+      "pearson_r": 0.0917,
+      "pearson_p": 0.7552
+    },
+    "lambda_dw": {
+      "spearman_rho": 0.4763,
+      "spearman_p": 0.08515,
+      "pearson_r": 0.152,
+      "pearson_p": 0.6039
+    },
+    "lambda_dw_05": {
+      "spearman_rho": 0.2588,
+      "spearman_p": 0.3717,
+      "pearson_r": 0.0576,
+      "pearson_p": 0.8448
+    },
+    "sigma_theta": {
+      "spearman_rho": -0.0881,
+      "spearman_p": 0.7646,
+      "pearson_r": 0.0002,
+      "pearson_p": 0.9995
+    },
+    "angSD_over_LambdaDW": {
+      "spearman_rho": -0.2202,
+      "spearman_p": 0.4493,
+      "pearson_r": -0.1565,
+      "pearson_p": 0.5931
+    },
+    "angSD_over_VarLnH": {
+      "spearman_rho": -0.0523,
+      "spearman_p": 0.8591,
+      "pearson_r": -0.0804,
+      "pearson_p": 0.7846
+    },
+    "gamma_G_low": {
+      "spearman_rho": -0.1789,
+      "spearman_p": 0.5405,
+      "pearson_r": -0.3284,
+      "pearson_p": 0.2516
+    },
+    "KG_ratio": {
+      "spearman_rho": -0.3716,
+      "spearman_p": 0.1907,
+      "pearson_r": -0.6481,
+      "pearson_p": 0.01219
+    },
+    "Pi_C": {
+      "spearman_rho": -0.3716,
+      "spearman_p": 0.1907,
+      "pearson_r": -0.6481,
+      "pearson_p": 0.01219
+    },
+    "KG_times_Z": {
+      "spearman_rho": -0.3661,
+      "spearman_p": 0.1979,
+      "pearson_r": -0.594,
+      "pearson_p": 0.0251
+    },
+    "f_na": {
+      "spearman_rho": 0.7103,
+      "spearman_p": 0.004421,
+      "pearson_r": 0.751,
+      "pearson_p": 0.001962
+    },
+    "pr_H": {
+      "spearman_rho": -0.0661,
+      "spearman_p": 0.8224,
+      "pearson_r": 0.1029,
+      "pearson_p": 0.7264
+    },
+    "Z_bond": {
+      "spearman_rho": -0.0881,
+      "spearman_p": 0.7646,
+      "pearson_r": -0.2289,
+      "pearson_p": 0.4313
+    },
+    "anharm_asym": {
+      "spearman_rho": 0.6827,
+      "spearman_p": 0.007129,
+      "pearson_r": 0.4391,
+      "pearson_p": 0.1163
+    }
+  },
+  "sw_causal_sweep_correlations": {
+    "w10_w50": {
+      "spearman_rho": -0.3546,
+      "spearman_p": 0.4351
+    },
+    "lambda_dw": {
+      "spearman_rho": 0.3744,
+      "spearman_p": 0.4081
+    },
+    "sigma_theta": {
+      "spearman_rho": 0.5123,
+      "spearman_p": 0.2398
+    },
+    "angSD_over_LambdaDW": {
+      "spearman_rho": 0.5123,
+      "spearman_p": 0.2398
+    },
+    "KG_ratio": {
+      "spearman_rho": -0.197,
+      "spearman_p": 0.672
+    },
+    "f_na": {
+      "spearman_rho": 0.6699,
+      "spearman_p": 0.09968
+    }
+  },
+  "systems": [
+    {
+      "name": "SW_lam30.0",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.4091,
+      "elapsed_s": 239.2,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.41494,
+        "sk10_sk50_sd": 0.00457,
+        "var_ln_H": 1.02446,
+        "var_ln_H_sd": 0.0255,
+        "lambda_dw_H": 2.67746,
+        "lambda_dw_H_sd": 0.06019,
+        "lambda_dw_H05": 2.06958,
+        "lambda_dw_H05_sd": 0.0393,
+        "pr_H": 0.51011,
+        "pr_H_sd": 0.05138,
+        "w10_w50": 0.41494,
+        "w10_w50_sd": 0.00457,
+        "w20_w80": 0.38588,
+        "w20_w80_sd": 0.00462,
+        "var_ln_D": 1.02446,
+        "var_ln_D_sd": 0.0255,
+        "lambda_dw": 2.67746,
+        "lambda_dw_sd": 0.06019,
+        "lambda_dw_05": 2.06958,
+        "lambda_dw_05_sd": 0.0393,
+        "lambda_w": 2.27411,
+        "lambda_w_sd": 0.04411,
+        "pr_low5": 0.51011,
+        "pr_low5_sd": 0.05138,
+        "K_born": 2.54851,
+        "K_born_sd": 0.06449,
+        "K_rel": 2.22809,
+        "K_rel_sd": 0.01983,
+        "G_born": 1.91087,
+        "G_born_sd": 0.02285,
+        "G_rel": 1.11843,
+        "G_rel_sd": 0.01021,
+        "f_na": 0.4146,
+        "f_na_sd": 0.01035,
+        "KG_ratio": 1.99222,
+        "KG_ratio_sd": 0.01708,
+        "Pi_C": 0.32556,
+        "Pi_C_sd": 0.01708,
+        "gamma_G_low": 0.17116,
+        "gamma_G_low_sd": 0.33527,
+        "Z_bond": 4.0,
+        "Z_bond_sd": 0.0099,
+        "S_coord": 0.25148,
+        "S_coord_sd": 0.03539,
+        "sigma_theta": 11.89869,
+        "sigma_theta_sd": 0.14373,
+        "q_tet": 0.93302,
+        "q_tet_sd": 0.00361,
+        "anharm_asym": 0.01869,
+        "anharm_asym_sd": 0.01624,
+        "angSD_over_LambdaDW": 4.44402,
+        "angSD_over_VarLnH": 11.6146,
+        "KG_times_Z": 7.96888
+      },
+      "tau_pts": [
+        [
+          0.1242,
+          1.4438
+        ],
+        [
+          0.10005,
+          8.3371
+        ],
+        [
+          0.0828,
+          19.3691
+        ],
+        [
+          0.07038,
+          26.1056
+        ],
+        [
+          0.0621,
+          30.5071
+        ],
+        [
+          0.0552,
+          35.6195
+        ],
+        [
+          0.04968,
+          36.6751
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.02296,
+      "iso_propensity": {
+        "mean_disp": 0.2788,
+        "r_nn": 1.1069,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.5507,
+        "best_rho_real": 0.5507,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.5507,
+            "rho_real": 0.5507,
+            "rho_within_species": 0.5507
+          },
+          "1.0rnn": {
+            "rho_mw": 0.3114,
+            "rho_real": 0.3114,
+            "rho_within_species": 0.3114
+          },
+          "1.5rnn": {
+            "rho_mw": 0.2396,
+            "rho_real": 0.2396,
+            "rho_within_species": 0.2396
+          },
+          "2.0rnn": {
+            "rho_mw": 0.2029,
+            "rho_real": 0.2029,
+            "rho_within_species": 0.2029
+          },
+          "2.5rnn": {
+            "rho_mw": 0.1817,
+            "rho_real": 0.1817,
+            "rho_within_species": 0.1817
+          },
+          "3.2rnn": {
+            "rho_mw": 0.1596,
+            "rho_real": 0.1596,
+            "rho_within_species": 0.1596
+          }
+        }
+      }
+    },
+    {
+      "name": "SW_lam26.0",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.4385,
+      "elapsed_s": 260.3,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.39385,
+        "sk10_sk50_sd": 0.00322,
+        "var_ln_H": 1.13122,
+        "var_ln_H_sd": 0.0229,
+        "lambda_dw_H": 2.95006,
+        "lambda_dw_H_sd": 0.09762,
+        "lambda_dw_H05": 2.22904,
+        "lambda_dw_H05_sd": 0.018,
+        "pr_H": 0.51253,
+        "pr_H_sd": 0.04185,
+        "w10_w50": 0.39385,
+        "w10_w50_sd": 0.00322,
+        "w20_w80": 0.36146,
+        "w20_w80_sd": 0.0016,
+        "var_ln_D": 1.13122,
+        "var_ln_D_sd": 0.0229,
+        "lambda_dw": 2.95006,
+        "lambda_dw_sd": 0.09762,
+        "lambda_dw_05": 2.22904,
+        "lambda_dw_05_sd": 0.018,
+        "lambda_w": 2.47865,
+        "lambda_w_sd": 0.07896,
+        "pr_low5": 0.51253,
+        "pr_low5_sd": 0.04185,
+        "K_born": 2.95621,
+        "K_born_sd": 0.03565,
+        "K_rel": 2.52989,
+        "K_rel_sd": 0.06491,
+        "G_born": 1.89921,
+        "G_born_sd": 0.01537,
+        "G_rel": 1.02093,
+        "G_rel_sd": 0.04849,
+        "f_na": 0.46253,
+        "f_na_sd": 0.02301,
+        "KG_ratio": 2.48078,
+        "KG_ratio_sd": 0.07337,
+        "Pi_C": 0.81412,
+        "Pi_C_sd": 0.07337,
+        "gamma_G_low": -0.35381,
+        "gamma_G_low_sd": 0.94667,
+        "Z_bond": 4.05324,
+        "Z_bond_sd": 0.01187,
+        "S_coord": 0.3061,
+        "S_coord_sd": 0.03444,
+        "sigma_theta": 12.81989,
+        "sigma_theta_sd": 0.32348,
+        "q_tet": 0.93567,
+        "q_tet_sd": 0.00186,
+        "anharm_asym": 0.02384,
+        "anharm_asym_sd": 0.02877,
+        "angSD_over_LambdaDW": 4.34564,
+        "angSD_over_VarLnH": 11.3328,
+        "KG_times_Z": 10.0552
+      },
+      "tau_pts": [
+        [
+          0.11412,
+          1.3529
+        ],
+        [
+          0.09193,
+          3.0571
+        ],
+        [
+          0.07608,
+          19.2815
+        ],
+        [
+          0.064668,
+          28.1587
+        ],
+        [
+          0.05706,
+          33.5657
+        ],
+        [
+          0.05072,
+          37.3905
+        ],
+        [
+          0.045648,
+          38.3782
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.023622,
+      "iso_propensity": {
+        "mean_disp": 0.2525,
+        "r_nn": 1.1011,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.5159,
+        "best_rho_real": 0.5159,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.5159,
+            "rho_real": 0.5159,
+            "rho_within_species": 0.5159
+          },
+          "1.0rnn": {
+            "rho_mw": 0.3909,
+            "rho_real": 0.3909,
+            "rho_within_species": 0.3909
+          },
+          "1.5rnn": {
+            "rho_mw": 0.3451,
+            "rho_real": 0.3451,
+            "rho_within_species": 0.3451
+          },
+          "2.0rnn": {
+            "rho_mw": 0.3271,
+            "rho_real": 0.3271,
+            "rho_within_species": 0.3271
+          },
+          "2.5rnn": {
+            "rho_mw": 0.3127,
+            "rho_real": 0.3127,
+            "rho_within_species": 0.3127
+          },
+          "3.2rnn": {
+            "rho_mw": 0.2985,
+            "rho_real": 0.2985,
+            "rho_within_species": 0.2985
+          }
+        }
+      }
+    },
+    {
+      "name": "SW_lam23.15",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.4536,
+      "elapsed_s": 278.3,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.36922,
+        "sk10_sk50_sd": 0.00391,
+        "var_ln_H": 1.28977,
+        "var_ln_H_sd": 0.03461,
+        "lambda_dw_H": 3.49118,
+        "lambda_dw_H_sd": 0.21703,
+        "lambda_dw_H05": 2.43718,
+        "lambda_dw_H05_sd": 0.02834,
+        "pr_H": 0.47464,
+        "pr_H_sd": 0.01963,
+        "w10_w50": 0.36922,
+        "w10_w50_sd": 0.00391,
+        "w20_w80": 0.34169,
+        "w20_w80_sd": 0.00184,
+        "var_ln_D": 1.28977,
+        "var_ln_D_sd": 0.03461,
+        "lambda_dw": 3.49118,
+        "lambda_dw_sd": 0.21703,
+        "lambda_dw_05": 2.43718,
+        "lambda_dw_05_sd": 0.02834,
+        "lambda_w": 2.89225,
+        "lambda_w_sd": 0.17445,
+        "pr_low5": 0.47464,
+        "pr_low5_sd": 0.01963,
+        "K_born": 3.50188,
+        "K_born_sd": 0.08078,
+        "K_rel": 2.80277,
+        "K_rel_sd": 0.17655,
+        "G_born": 2.02962,
+        "G_born_sd": 0.02034,
+        "G_rel": 0.86767,
+        "G_rel_sd": 0.05393,
+        "f_na": 0.57255,
+        "f_na_sd": 0.02532,
+        "KG_ratio": 3.2375,
+        "KG_ratio_sd": 0.24331,
+        "Pi_C": 1.57083,
+        "Pi_C_sd": 0.24331,
+        "gamma_G_low": -0.59019,
+        "gamma_G_low_sd": 3.83818,
+        "Z_bond": 4.19444,
+        "Z_bond_sd": 0.03051,
+        "S_coord": 0.50265,
+        "S_coord_sd": 0.04816,
+        "sigma_theta": 15.72911,
+        "sigma_theta_sd": 0.72481,
+        "q_tet": 0.93748,
+        "q_tet_sd": 0.00286,
+        "anharm_asym": 0.04816,
+        "anharm_asym_sd": 0.03219,
+        "angSD_over_LambdaDW": 4.50538,
+        "angSD_over_VarLnH": 12.19528,
+        "KG_times_Z": 13.5795
+      },
+      "tau_pts": [
+        [
+          0.106938,
+          1.3365
+        ],
+        [
+          0.086144,
+          1.9359
+        ],
+        [
+          0.071292,
+          4.3869
+        ],
+        [
+          0.060598,
+          17.2738
+        ],
+        [
+          0.053469,
+          31.684
+        ],
+        [
+          0.047528,
+          37.1074
+        ],
+        [
+          0.042775,
+          39.1677
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.023485,
+      "iso_propensity": {
+        "mean_disp": 0.2807,
+        "r_nn": 1.0998,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.5705,
+        "best_rho_real": 0.5705,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.5705,
+            "rho_real": 0.5705,
+            "rho_within_species": 0.5705
+          },
+          "1.0rnn": {
+            "rho_mw": 0.3927,
+            "rho_real": 0.3927,
+            "rho_within_species": 0.3927
+          },
+          "1.5rnn": {
+            "rho_mw": 0.3342,
+            "rho_real": 0.3342,
+            "rho_within_species": 0.3342
+          },
+          "2.0rnn": {
+            "rho_mw": 0.3066,
+            "rho_real": 0.3066,
+            "rho_within_species": 0.3066
+          },
+          "2.5rnn": {
+            "rho_mw": 0.2921,
+            "rho_real": 0.2921,
+            "rho_within_species": 0.2921
+          },
+          "3.2rnn": {
+            "rho_mw": 0.2794,
+            "rho_real": 0.2794,
+            "rho_within_species": 0.2794
+          }
+        }
+      }
+    },
+    {
+      "name": "SW_lam21.0",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.4865,
+      "elapsed_s": 318.7,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.35628,
+        "sk10_sk50_sd": 0.0039,
+        "var_ln_H": 1.41094,
+        "var_ln_H_sd": 0.02747,
+        "lambda_dw_H": 4.00192,
+        "lambda_dw_H_sd": 0.30776,
+        "lambda_dw_H05": 2.61221,
+        "lambda_dw_H05_sd": 0.02505,
+        "pr_H": 0.47174,
+        "pr_H_sd": 0.01331,
+        "w10_w50": 0.35628,
+        "w10_w50_sd": 0.0039,
+        "w20_w80": 0.33626,
+        "w20_w80_sd": 0.00192,
+        "var_ln_D": 1.41094,
+        "var_ln_D_sd": 0.02747,
+        "lambda_dw": 4.00192,
+        "lambda_dw_sd": 0.30776,
+        "lambda_dw_05": 2.61221,
+        "lambda_dw_05_sd": 0.02505,
+        "lambda_w": 3.26972,
+        "lambda_w_sd": 0.25156,
+        "pr_low5": 0.47174,
+        "pr_low5_sd": 0.01331,
+        "K_born": 5.91487,
+        "K_born_sd": 0.10447,
+        "K_rel": -74.93815,
+        "K_rel_sd": 223.87324,
+        "G_born": 1.97911,
+        "G_born_sd": 0.02931,
+        "G_rel": -160.64777,
+        "G_rel_sd": 456.52603,
+        "f_na": 82.10254,
+        "f_na_sd": 230.47626,
+        "KG_ratio": -78624511.09579,
+        "KG_ratio_sd": 222383715.61328,
+        "Pi_C": -78624512.76246,
+        "Pi_C_sd": 222383715.61328,
+        "gamma_G_low": -1.96605,
+        "gamma_G_low_sd": 11.00956,
+        "Z_bond": 4.70023,
+        "Z_bond_sd": 0.05728,
+        "S_coord": 0.90414,
+        "S_coord_sd": 0.04858,
+        "sigma_theta": 22.93431,
+        "sigma_theta_sd": 0.43463,
+        "q_tet": 0.90852,
+        "q_tet_sd": 0.00838,
+        "anharm_asym": 0.04821,
+        "anharm_asym_sd": 0.02411,
+        "angSD_over_LambdaDW": 5.73083,
+        "angSD_over_VarLnH": 16.25463,
+        "KG_times_Z": -369553285.78777
+      },
+      "tau_pts": [
+        [
+          0.10152,
+          1.356
+        ],
+        [
+          0.08178,
+          1.776
+        ],
+        [
+          0.06768,
+          2.555
+        ],
+        [
+          0.057528,
+          3.6581
+        ],
+        [
+          0.05076,
+          6.2795
+        ],
+        [
+          0.04512,
+          13.0583
+        ],
+        [
+          0.040608,
+          20.3425
+        ]
+      ],
+      "m_myega_16dec": 40.97,
+      "curvature_c_over_Tg": 1.5605,
+      "Tg_comp": 0.02577,
+      "iso_propensity": {
+        "mean_disp": 0.9099,
+        "r_nn": 1.1349,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.1408,
+        "best_rho_real": 0.1408,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.1408,
+            "rho_real": 0.1408,
+            "rho_within_species": 0.1408
+          },
+          "1.0rnn": {
+            "rho_mw": 0.0197,
+            "rho_real": 0.0197,
+            "rho_within_species": 0.0197
+          },
+          "1.5rnn": {
+            "rho_mw": -0.0222,
+            "rho_real": -0.0222,
+            "rho_within_species": -0.0222
+          },
+          "2.0rnn": {
+            "rho_mw": -0.0411,
+            "rho_real": -0.0411,
+            "rho_within_species": -0.0411
+          },
+          "2.5rnn": {
+            "rho_mw": -0.0498,
+            "rho_real": -0.0498,
+            "rho_within_species": -0.0498
+          },
+          "3.2rnn": {
+            "rho_mw": -0.0563,
+            "rho_real": -0.0563,
+            "rho_within_species": -0.0563
+          }
+        }
+      }
+    },
+    {
+      "name": "SW_lam19.0",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.5238,
+      "elapsed_s": 368.1,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.37515,
+        "sk10_sk50_sd": 0.00631,
+        "var_ln_H": 1.40076,
+        "var_ln_H_sd": 0.0296,
+        "lambda_dw_H": 4.01242,
+        "lambda_dw_H_sd": 0.17795,
+        "lambda_dw_H05": 2.59021,
+        "lambda_dw_H05_sd": 0.0409,
+        "pr_H": 0.47433,
+        "pr_H_sd": 0.01482,
+        "w10_w50": 0.37515,
+        "w10_w50_sd": 0.00631,
+        "w20_w80": 0.34268,
+        "w20_w80_sd": 0.00396,
+        "var_ln_D": 1.40076,
+        "var_ln_D_sd": 0.0296,
+        "lambda_dw": 4.01242,
+        "lambda_dw_sd": 0.17795,
+        "lambda_dw_05": 2.59021,
+        "lambda_dw_05_sd": 0.0409,
+        "lambda_w": 3.25829,
+        "lambda_w_sd": 0.14097,
+        "pr_low5": 0.47433,
+        "pr_low5_sd": 0.01482,
+        "K_born": 9.96549,
+        "K_born_sd": 0.31109,
+        "K_rel": 6.77851,
+        "K_rel_sd": 0.43804,
+        "G_born": 1.95222,
+        "G_born_sd": 0.08974,
+        "G_rel": -2.99529,
+        "G_rel_sd": 10.20103,
+        "f_na": 2.44838,
+        "f_na_sd": 4.99307,
+        "KG_ratio": 1644699.04772,
+        "KG_ratio_sd": 3045420.59401,
+        "Pi_C": 1644697.38105,
+        "Pi_C_sd": 3045420.59401,
+        "gamma_G_low": 6.021,
+        "gamma_G_low_sd": 6.52624,
+        "Z_bond": 5.45255,
+        "Z_bond_sd": 0.04299,
+        "S_coord": 1.0915,
+        "S_coord_sd": 0.04848,
+        "sigma_theta": 27.2456,
+        "sigma_theta_sd": 0.23288,
+        "q_tet": 0.83933,
+        "q_tet_sd": 0.0448,
+        "anharm_asym": 0.06638,
+        "anharm_asym_sd": 0.03249,
+        "angSD_over_LambdaDW": 6.79032,
+        "angSD_over_VarLnH": 19.45058,
+        "KG_times_Z": 8967803.79265
+      },
+      "tau_pts": [
+        [
+          0.09648,
+          1.2829
+        ],
+        [
+          0.07772,
+          1.5776
+        ],
+        [
+          0.06432,
+          2.0704
+        ],
+        [
+          0.054672,
+          2.6189
+        ],
+        [
+          0.04824,
+          3.2731
+        ],
+        [
+          0.04288,
+          4.1286
+        ],
+        [
+          0.038592,
+          5.371
+        ]
+      ],
+      "m_myega_16dec": 19.46,
+      "curvature_c_over_Tg": 0.2163,
+      "Tg_comp": 0.010398,
+      "iso_propensity": {
+        "mean_disp": 1.4293,
+        "r_nn": 1.1592,
+        "best_cg_scale": "3.2rnn",
+        "best_rho_within": -0.1045,
+        "best_rho_real": -0.1045,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": -0.1159,
+            "rho_real": -0.1159,
+            "rho_within_species": -0.1159
+          },
+          "1.0rnn": {
+            "rho_mw": -0.1607,
+            "rho_real": -0.1607,
+            "rho_within_species": -0.1607
+          },
+          "1.5rnn": {
+            "rho_mw": -0.1375,
+            "rho_real": -0.1375,
+            "rho_within_species": -0.1375
+          },
+          "2.0rnn": {
+            "rho_mw": -0.1213,
+            "rho_real": -0.1213,
+            "rho_within_species": -0.1213
+          },
+          "2.5rnn": {
+            "rho_mw": -0.1108,
+            "rho_real": -0.1108,
+            "rho_within_species": -0.1108
+          },
+          "3.2rnn": {
+            "rho_mw": -0.1045,
+            "rho_real": -0.1045,
+            "rho_within_species": -0.1045
+          }
+        }
+      }
+    },
+    {
+      "name": "SW_lam17.5",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.5376,
+      "elapsed_s": 378.1,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.38322,
+        "sk10_sk50_sd": 0.00511,
+        "var_ln_H": 1.41365,
+        "var_ln_H_sd": 0.03829,
+        "lambda_dw_H": 4.05269,
+        "lambda_dw_H_sd": 0.25165,
+        "lambda_dw_H05": 2.62277,
+        "lambda_dw_H05_sd": 0.03898,
+        "pr_H": 0.48163,
+        "pr_H_sd": 0.00701,
+        "w10_w50": 0.38322,
+        "w10_w50_sd": 0.00511,
+        "w20_w80": 0.33681,
+        "w20_w80_sd": 0.00314,
+        "var_ln_D": 1.41365,
+        "var_ln_D_sd": 0.03829,
+        "lambda_dw": 4.05269,
+        "lambda_dw_sd": 0.25165,
+        "lambda_dw_05": 2.62277,
+        "lambda_dw_05_sd": 0.03898,
+        "lambda_w": 3.27311,
+        "lambda_w_sd": 0.19834,
+        "pr_low5": 0.48163,
+        "pr_low5_sd": 0.00701,
+        "K_born": 11.97835,
+        "K_born_sd": 0.22152,
+        "K_rel": -85.17721,
+        "K_rel_sd": 250.51686,
+        "G_born": 1.93501,
+        "G_born_sd": 0.07983,
+        "G_rel": -85.12724,
+        "G_rel_sd": 243.17441,
+        "f_na": 45.2118,
+        "f_na_sd": 126.28187,
+        "KG_ratio": -88052607.81956,
+        "KG_ratio_sd": 249050391.99235,
+        "Pi_C": -88052609.48623,
+        "Pi_C_sd": 249050391.99235,
+        "gamma_G_low": 3.80456,
+        "gamma_G_low_sd": 5.80857,
+        "Z_bond": 5.95833,
+        "Z_bond_sd": 0.10346,
+        "S_coord": 1.22051,
+        "S_coord_sd": 0.03926,
+        "sigma_theta": 28.88765,
+        "sigma_theta_sd": 0.23198,
+        "q_tet": 0.80688,
+        "q_tet_sd": 0.08575,
+        "anharm_asym": 0.08394,
+        "anharm_asym_sd": 0.03293,
+        "angSD_over_LambdaDW": 7.12802,
+        "angSD_over_VarLnH": 20.4348,
+        "KG_times_Z": -524646494.74952
+      },
+      "tau_pts": [
+        [
+          0.0927,
+          1.3241
+        ],
+        [
+          0.074675,
+          1.6818
+        ],
+        [
+          0.0618,
+          2.1156
+        ],
+        [
+          0.05253,
+          2.8317
+        ],
+        [
+          0.04635,
+          3.6223
+        ],
+        [
+          0.0412,
+          4.2698
+        ],
+        [
+          0.03708,
+          5.4624
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.008663,
+      "iso_propensity": {
+        "mean_disp": 1.4487,
+        "r_nn": 1.1683,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.1592,
+        "best_rho_real": 0.1592,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.1592,
+            "rho_real": 0.1592,
+            "rho_within_species": 0.1592
+          },
+          "1.0rnn": {
+            "rho_mw": 0.0328,
+            "rho_real": 0.0328,
+            "rho_within_species": 0.0328
+          },
+          "1.5rnn": {
+            "rho_mw": 0.0261,
+            "rho_real": 0.0261,
+            "rho_within_species": 0.0261
+          },
+          "2.0rnn": {
+            "rho_mw": 0.0243,
+            "rho_real": 0.0243,
+            "rho_within_species": 0.0243
+          },
+          "2.5rnn": {
+            "rho_mw": 0.0227,
+            "rho_real": 0.0227,
+            "rho_within_species": 0.0227
+          },
+          "3.2rnn": {
+            "rho_mw": 0.0243,
+            "rho_real": 0.0243,
+            "rho_within_species": 0.0243
+          }
+        }
+      }
+    },
+    {
+      "name": "SW_lam15.0",
+      "family": "SW",
+      "N": 216,
+      "rho_eq": 0.5597,
+      "elapsed_s": 389.9,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.40234,
+        "sk10_sk50_sd": 0.00498,
+        "var_ln_H": 1.35084,
+        "var_ln_H_sd": 0.03338,
+        "lambda_dw_H": 3.69084,
+        "lambda_dw_H_sd": 0.21083,
+        "lambda_dw_H05": 2.57244,
+        "lambda_dw_H05_sd": 0.03735,
+        "pr_H": 0.47875,
+        "pr_H_sd": 0.01154,
+        "w10_w50": 0.40234,
+        "w10_w50_sd": 0.00498,
+        "w20_w80": 0.33416,
+        "w20_w80_sd": 0.0026,
+        "var_ln_D": 1.35084,
+        "var_ln_D_sd": 0.03338,
+        "lambda_dw": 3.69084,
+        "lambda_dw_sd": 0.21083,
+        "lambda_dw_05": 2.57244,
+        "lambda_dw_05_sd": 0.03735,
+        "lambda_w": 2.98076,
+        "lambda_w_sd": 0.16652,
+        "pr_low5": 0.47875,
+        "pr_low5_sd": 0.01154,
+        "K_born": 14.26376,
+        "K_born_sd": 0.19821,
+        "K_rel": -53.72685,
+        "K_rel_sd": 168.10159,
+        "G_born": 1.74342,
+        "G_born_sd": 0.07066,
+        "G_rel": -48.40062,
+        "G_rel_sd": 139.6748,
+        "f_na": 30.12093,
+        "f_na_sd": 83.95081,
+        "KG_ratio": -58506612.76917,
+        "KG_ratio_sd": 165481700.75197,
+        "Pi_C": -58506614.43584,
+        "Pi_C_sd": 165481700.75197,
+        "gamma_G_low": 3.46123,
+        "gamma_G_low_sd": 8.78873,
+        "Z_bond": 7.03704,
+        "Z_bond_sd": 0.06622,
+        "S_coord": 1.38824,
+        "S_coord_sd": 0.03576,
+        "sigma_theta": 31.08008,
+        "sigma_theta_sd": 0.16295,
+        "q_tet": 0.33406,
+        "q_tet_sd": 0.36541,
+        "anharm_asym": 0.08462,
+        "anharm_asym_sd": 0.03073,
+        "angSD_over_LambdaDW": 8.42087,
+        "angSD_over_VarLnH": 23.00797,
+        "KG_times_Z": -411713374.32116
+      },
+      "tau_pts": [
+        [
+          0.0864,
+          1.5114
+        ],
+        [
+          0.0696,
+          2.0806
+        ],
+        [
+          0.0576,
+          2.8523
+        ],
+        [
+          0.04896,
+          3.9787
+        ],
+        [
+          0.0432,
+          5.48
+        ],
+        [
+          0.0384,
+          7.6751
+        ],
+        [
+          0.03456,
+          11.9776
+        ]
+      ],
+      "m_myega_16dec": 27.41,
+      "curvature_c_over_Tg": 0.7134,
+      "Tg_comp": 0.015292,
+      "iso_propensity": {
+        "mean_disp": 0.9981,
+        "r_nn": 1.1864,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.2212,
+        "best_rho_real": 0.2212,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.2212,
+            "rho_real": 0.2212,
+            "rho_within_species": 0.2212
+          },
+          "1.0rnn": {
+            "rho_mw": 0.1108,
+            "rho_real": 0.1108,
+            "rho_within_species": 0.1108
+          },
+          "1.5rnn": {
+            "rho_mw": 0.0823,
+            "rho_real": 0.0823,
+            "rho_within_species": 0.0823
+          },
+          "2.0rnn": {
+            "rho_mw": 0.0729,
+            "rho_real": 0.0729,
+            "rho_within_species": 0.0729
+          },
+          "2.5rnn": {
+            "rho_mw": 0.0654,
+            "rho_real": 0.0654,
+            "rho_within_species": 0.0654
+          },
+          "3.2rnn": {
+            "rho_mw": 0.0607,
+            "rho_real": 0.0607,
+            "rho_within_species": 0.0607
+          }
+        }
+      }
+    },
+    {
+      "name": "KA_LJ_rho1.10",
+      "family": "LJ",
+      "N": 250,
+      "rho_eq": 1.1,
+      "elapsed_s": 285.6,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.41884,
+        "sk10_sk50_sd": 0.00567,
+        "var_ln_H": 1.24024,
+        "var_ln_H_sd": 0.03578,
+        "lambda_dw_H": 3.83369,
+        "lambda_dw_H_sd": 0.41928,
+        "lambda_dw_H05": 2.23092,
+        "lambda_dw_H05_sd": 0.04483,
+        "pr_H": 0.38228,
+        "pr_H_sd": 0.01729,
+        "w10_w50": 0.41884,
+        "w10_w50_sd": 0.00567,
+        "w20_w80": 0.40052,
+        "w20_w80_sd": 0.00402,
+        "var_ln_D": 1.24024,
+        "var_ln_D_sd": 0.03578,
+        "lambda_dw": 3.83369,
+        "lambda_dw_sd": 0.41928,
+        "lambda_dw_05": 2.23092,
+        "lambda_dw_05_sd": 0.04483,
+        "lambda_w": 3.17169,
+        "lambda_w_sd": 0.34762,
+        "pr_low5": 0.38228,
+        "pr_low5_sd": 0.01729,
+        "K_born": 41.72007,
+        "K_born_sd": 0.84814,
+        "K_rel": 30.9681,
+        "K_rel_sd": 3.2753,
+        "G_born": 27.08167,
+        "G_born_sd": 0.54325,
+        "G_rel": 9.84883,
+        "G_rel_sd": 1.24482,
+        "f_na": 0.63645,
+        "f_na_sd": 0.04334,
+        "KG_ratio": 3.169,
+        "KG_ratio_sd": 0.38799,
+        "Pi_C": 1.50233,
+        "Pi_C_sd": 0.38799,
+        "gamma_G_low": 6.35546,
+        "gamma_G_low_sd": 8.0961,
+        "Z_bond": 13.927,
+        "Z_bond_sd": 0.0735,
+        "S_coord": 1.7395,
+        "S_coord_sd": 0.05162,
+        "sigma_theta": 34.83906,
+        "sigma_theta_sd": 0.02329,
+        "q_tet": 0.0,
+        "q_tet_sd": 0.0,
+        "anharm_asym": 0.01807,
+        "anharm_asym_sd": 0.00762,
+        "angSD_over_LambdaDW": 9.0876,
+        "angSD_over_VarLnH": 28.09058,
+        "KG_times_Z": 44.13466
+      },
+      "tau_pts": [
+        [
+          0.84728,
+          0.8522
+        ],
+        [
+          0.63546,
+          1.513
+        ],
+        [
+          0.508368,
+          2.702
+        ],
+        [
+          0.42364,
+          4.9451
+        ],
+        [
+          0.367155,
+          7.7437
+        ],
+        [
+          0.331851,
+          8.9198
+        ],
+        [
+          0.310669,
+          9.1907
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.116237,
+      "iso_propensity": {
+        "mean_disp": 0.3922,
+        "r_nn": 0.8861,
+        "best_cg_scale": "1.0rnn",
+        "best_rho_within": 0.5296,
+        "best_rho_real": 0.477,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.4974,
+            "rho_real": 0.4974,
+            "rho_within_species": 0.4959
+          },
+          "1.0rnn": {
+            "rho_mw": 0.477,
+            "rho_real": 0.477,
+            "rho_within_species": 0.5296
+          },
+          "1.5rnn": {
+            "rho_mw": 0.4529,
+            "rho_real": 0.4529,
+            "rho_within_species": 0.4978
+          },
+          "2.0rnn": {
+            "rho_mw": 0.4404,
+            "rho_real": 0.4404,
+            "rho_within_species": 0.4771
+          },
+          "2.5rnn": {
+            "rho_mw": 0.4343,
+            "rho_real": 0.4343,
+            "rho_within_species": 0.4675
+          },
+          "3.2rnn": {
+            "rho_mw": 0.4259,
+            "rho_real": 0.4259,
+            "rho_within_species": 0.4543
+          }
+        }
+      }
+    },
+    {
+      "name": "KA_LJ_rho1.20",
+      "family": "LJ",
+      "N": 250,
+      "rho_eq": 1.2,
+      "elapsed_s": 327.9,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.42366,
+        "sk10_sk50_sd": 0.00762,
+        "var_ln_H": 1.18994,
+        "var_ln_H_sd": 0.05269,
+        "lambda_dw_H": 3.59923,
+        "lambda_dw_H_sd": 0.40847,
+        "lambda_dw_H05": 2.15988,
+        "lambda_dw_H05_sd": 0.0521,
+        "pr_H": 0.38178,
+        "pr_H_sd": 0.02096,
+        "w10_w50": 0.42366,
+        "w10_w50_sd": 0.00762,
+        "w20_w80": 0.40543,
+        "w20_w80_sd": 0.00556,
+        "var_ln_D": 1.18994,
+        "var_ln_D_sd": 0.05269,
+        "lambda_dw": 3.59923,
+        "lambda_dw_sd": 0.40847,
+        "lambda_dw_05": 2.15988,
+        "lambda_dw_05_sd": 0.0521,
+        "lambda_w": 3.00167,
+        "lambda_w_sd": 0.33001,
+        "pr_low5": 0.38178,
+        "pr_low5_sd": 0.02096,
+        "K_born": 70.35909,
+        "K_born_sd": 0.23185,
+        "K_rel": 66.0467,
+        "K_rel_sd": 0.31529,
+        "G_born": 41.50136,
+        "G_born_sd": 0.55097,
+        "G_rel": 15.28228,
+        "G_rel_sd": 2.3783,
+        "f_na": 0.63178,
+        "f_na_sd": 0.05724,
+        "KG_ratio": 4.43102,
+        "KG_ratio_sd": 0.81382,
+        "Pi_C": 2.76435,
+        "Pi_C_sd": 0.81382,
+        "gamma_G_low": 2.94214,
+        "gamma_G_low_sd": 1.08879,
+        "Z_bond": 14.093,
+        "Z_bond_sd": 0.03702,
+        "S_coord": 1.66481,
+        "S_coord_sd": 0.0379,
+        "sigma_theta": 34.80575,
+        "sigma_theta_sd": 0.01944,
+        "q_tet": 0.0,
+        "q_tet_sd": 0.0,
+        "anharm_asym": 0.0182,
+        "anharm_asym_sd": 0.01123,
+        "angSD_over_LambdaDW": 9.67033,
+        "angSD_over_VarLnH": 29.25,
+        "KG_times_Z": 62.44636
+      },
+      "tau_pts": [
+        [
+          1.2,
+          0.7948
+        ],
+        [
+          0.9,
+          1.441
+        ],
+        [
+          0.72,
+          2.8209
+        ],
+        [
+          0.6,
+          4.4372
+        ],
+        [
+          0.52,
+          6.237
+        ],
+        [
+          0.47,
+          7.1525
+        ],
+        [
+          0.44,
+          7.6369
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.154121,
+      "iso_propensity": {
+        "mean_disp": 0.2501,
+        "r_nn": 0.8712,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.3097,
+        "best_rho_real": 0.4029,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.4029,
+            "rho_real": 0.4029,
+            "rho_within_species": 0.3097
+          },
+          "1.0rnn": {
+            "rho_mw": 0.2411,
+            "rho_real": 0.2411,
+            "rho_within_species": 0.2174
+          },
+          "1.5rnn": {
+            "rho_mw": 0.186,
+            "rho_real": 0.186,
+            "rho_within_species": 0.1708
+          },
+          "2.0rnn": {
+            "rho_mw": 0.1609,
+            "rho_real": 0.1609,
+            "rho_within_species": 0.1531
+          },
+          "2.5rnn": {
+            "rho_mw": 0.1485,
+            "rho_real": 0.1485,
+            "rho_within_species": 0.1376
+          },
+          "3.2rnn": {
+            "rho_mw": 0.1392,
+            "rho_real": 0.1392,
+            "rho_within_species": 0.1234
+          }
+        }
+      }
+    },
+    {
+      "name": "KA_LJ_rho1.30",
+      "family": "LJ",
+      "N": 250,
+      "rho_eq": 1.3,
+      "elapsed_s": 326.9,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.42352,
+        "sk10_sk50_sd": 0.00446,
+        "var_ln_H": 1.20529,
+        "var_ln_H_sd": 0.03998,
+        "lambda_dw_H": 3.64121,
+        "lambda_dw_H_sd": 0.22442,
+        "lambda_dw_H05": 2.16916,
+        "lambda_dw_H05_sd": 0.03665,
+        "pr_H": 0.39285,
+        "pr_H_sd": 0.02435,
+        "w10_w50": 0.42352,
+        "w10_w50_sd": 0.00446,
+        "w20_w80": 0.40458,
+        "w20_w80_sd": 0.00414,
+        "var_ln_D": 1.20529,
+        "var_ln_D_sd": 0.03998,
+        "lambda_dw": 3.64121,
+        "lambda_dw_sd": 0.22442,
+        "lambda_dw_05": 2.16916,
+        "lambda_dw_05_sd": 0.03665,
+        "lambda_w": 3.03555,
+        "lambda_w_sd": 0.17892,
+        "pr_low5": 0.39285,
+        "pr_low5_sd": 0.02435,
+        "K_born": 120.3268,
+        "K_born_sd": 0.53448,
+        "K_rel": 117.13284,
+        "K_rel_sd": 0.51005,
+        "G_born": 65.99185,
+        "G_born_sd": 0.46721,
+        "G_rel": 26.17546,
+        "G_rel_sd": 2.8361,
+        "f_na": 0.60324,
+        "f_na_sd": 0.04429,
+        "KG_ratio": 4.52025,
+        "KG_ratio_sd": 0.48021,
+        "Pi_C": 2.85359,
+        "Pi_C_sd": 0.48021,
+        "gamma_G_low": 2.48009,
+        "gamma_G_low_sd": 0.37703,
+        "Z_bond": 13.969,
+        "Z_bond_sd": 0.06754,
+        "S_coord": 1.67712,
+        "S_coord_sd": 0.04113,
+        "sigma_theta": 34.70913,
+        "sigma_theta_sd": 0.04429,
+        "q_tet": 0.0,
+        "q_tet_sd": 0.0,
+        "anharm_asym": 0.01531,
+        "anharm_asym_sd": 0.00518,
+        "angSD_over_LambdaDW": 9.53231,
+        "angSD_over_VarLnH": 28.79733,
+        "KG_times_Z": 63.14337
+      },
+      "tau_pts": [
+        [
+          1.652836,
+          0.7672
+        ],
+        [
+          1.239627,
+          1.304
+        ],
+        [
+          0.991701,
+          2.4392
+        ],
+        [
+          0.826418,
+          3.6978
+        ],
+        [
+          0.716229,
+          5.2535
+        ],
+        [
+          0.647361,
+          5.6486
+        ],
+        [
+          0.60604,
+          5.8185
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.194959,
+      "iso_propensity": {
+        "mean_disp": 0.2235,
+        "r_nn": 0.8512,
+        "best_cg_scale": "1.0rnn",
+        "best_rho_within": 0.6248,
+        "best_rho_real": 0.5749,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.4968,
+            "rho_real": 0.4968,
+            "rho_within_species": 0.4313
+          },
+          "1.0rnn": {
+            "rho_mw": 0.5749,
+            "rho_real": 0.5749,
+            "rho_within_species": 0.6248
+          },
+          "1.5rnn": {
+            "rho_mw": 0.5388,
+            "rho_real": 0.5388,
+            "rho_within_species": 0.5919
+          },
+          "2.0rnn": {
+            "rho_mw": 0.5132,
+            "rho_real": 0.5132,
+            "rho_within_species": 0.5736
+          },
+          "2.5rnn": {
+            "rho_mw": 0.4958,
+            "rho_real": 0.4958,
+            "rho_within_species": 0.5545
+          },
+          "3.2rnn": {
+            "rho_mw": 0.4811,
+            "rho_real": 0.4811,
+            "rho_within_species": 0.5469
+          }
+        }
+      }
+    },
+    {
+      "name": "KA_LJ_rho1.40",
+      "family": "LJ",
+      "N": 250,
+      "rho_eq": 1.4,
+      "elapsed_s": 313.7,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.43199,
+        "sk10_sk50_sd": 0.00221,
+        "var_ln_H": 1.11651,
+        "var_ln_H_sd": 0.00659,
+        "lambda_dw_H": 3.16985,
+        "lambda_dw_H_sd": 0.05392,
+        "lambda_dw_H05": 2.09277,
+        "lambda_dw_H05_sd": 0.0075,
+        "pr_H": 0.40557,
+        "pr_H_sd": 0.00598,
+        "w10_w50": 0.43199,
+        "w10_w50_sd": 0.00221,
+        "w20_w80": 0.40776,
+        "w20_w80_sd": 0.00166,
+        "var_ln_D": 1.11651,
+        "var_ln_D_sd": 0.00659,
+        "lambda_dw": 3.16985,
+        "lambda_dw_sd": 0.05392,
+        "lambda_dw_05": 2.09277,
+        "lambda_dw_05_sd": 0.0075,
+        "lambda_w": 2.66253,
+        "lambda_w_sd": 0.0469,
+        "pr_low5": 0.40557,
+        "pr_low5_sd": 0.00598,
+        "K_born": 187.82476,
+        "K_born_sd": 0.2522,
+        "K_rel": 185.81198,
+        "K_rel_sd": 0.2922,
+        "G_born": 96.96998,
+        "G_born_sd": 0.18365,
+        "G_rel": 47.10576,
+        "G_rel_sd": 2.41323,
+        "f_na": 0.51425,
+        "f_na_sd": 0.02426,
+        "KG_ratio": 3.95454,
+        "KG_ratio_sd": 0.2228,
+        "Pi_C": 2.28788,
+        "Pi_C_sd": 0.2228,
+        "gamma_G_low": 2.76543,
+        "gamma_G_low_sd": 0.08565,
+        "Z_bond": 14.041,
+        "Z_bond_sd": 0.03037,
+        "S_coord": 1.64151,
+        "S_coord_sd": 0.01743,
+        "sigma_theta": 34.70841,
+        "sigma_theta_sd": 0.01204,
+        "q_tet": 0.0,
+        "q_tet_sd": 0.0,
+        "anharm_asym": 0.00905,
+        "anharm_asym_sd": 0.00118,
+        "angSD_over_LambdaDW": 10.94954,
+        "angSD_over_VarLnH": 31.08652,
+        "KG_times_Z": 55.5257
+      },
+      "tau_pts": [
+        [
+          2.223148,
+          0.6519
+        ],
+        [
+          1.667361,
+          1.2328
+        ],
+        [
+          1.333889,
+          2.2341
+        ],
+        [
+          1.111574,
+          3.3074
+        ],
+        [
+          0.963364,
+          3.7962
+        ],
+        [
+          0.870733,
+          4.4636
+        ],
+        [
+          0.815154,
+          4.1704
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.239315,
+      "iso_propensity": {
+        "mean_disp": 0.211,
+        "r_nn": 0.8384,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.432,
+        "best_rho_real": 0.4284,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.4284,
+            "rho_real": 0.4284,
+            "rho_within_species": 0.432
+          },
+          "1.0rnn": {
+            "rho_mw": 0.3609,
+            "rho_real": 0.3609,
+            "rho_within_species": 0.3809
+          },
+          "1.5rnn": {
+            "rho_mw": 0.316,
+            "rho_real": 0.316,
+            "rho_within_species": 0.3508
+          },
+          "2.0rnn": {
+            "rho_mw": 0.2837,
+            "rho_real": 0.2837,
+            "rho_within_species": 0.3175
+          },
+          "2.5rnn": {
+            "rho_mw": 0.2654,
+            "rho_real": 0.2654,
+            "rho_within_species": 0.3014
+          },
+          "3.2rnn": {
+            "rho_mw": 0.2499,
+            "rho_real": 0.2499,
+            "rho_within_species": 0.285
+          }
+        }
+      }
+    },
+    {
+      "name": "Wahn_LJ",
+      "family": "LJ",
+      "N": 256,
+      "rho_eq": 1.296,
+      "elapsed_s": 396.2,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.42278,
+        "sk10_sk50_sd": 0.0,
+        "var_ln_H": 1.17414,
+        "var_ln_H_sd": 0.0,
+        "lambda_dw_H": 3.46096,
+        "lambda_dw_H_sd": 0.0,
+        "lambda_dw_H05": 2.13631,
+        "lambda_dw_H05_sd": 0.0,
+        "pr_H": 0.46074,
+        "pr_H_sd": 0.0,
+        "w10_w50": 0.41966,
+        "w10_w50_sd": 0.0,
+        "w20_w80": 0.39629,
+        "w20_w80_sd": 0.0,
+        "var_ln_D": 1.2285,
+        "var_ln_D_sd": 0.0,
+        "lambda_dw": 3.62935,
+        "lambda_dw_sd": 0.0,
+        "lambda_dw_05": 2.2283,
+        "lambda_dw_05_sd": 0.0,
+        "lambda_w": 3.0039,
+        "lambda_w_sd": 0.0,
+        "pr_low5": 0.44416,
+        "pr_low5_sd": 0.0,
+        "K_born": 1144.83726,
+        "K_born_sd": 0.0,
+        "K_rel": 1144.57696,
+        "K_rel_sd": 0.0,
+        "G_born": 544.17173,
+        "G_born_sd": 0.0,
+        "G_rel": 257.42444,
+        "G_rel_sd": 0.0,
+        "f_na": 0.52694,
+        "f_na_sd": 0.0,
+        "KG_ratio": 4.44626,
+        "KG_ratio_sd": 0.0,
+        "Pi_C": 2.7796,
+        "Pi_C_sd": 0.0,
+        "gamma_G_low": 2.4938,
+        "gamma_G_low_sd": 0.0,
+        "Z_bond": 16.63281,
+        "Z_bond_sd": 0.0,
+        "S_coord": 1.75918,
+        "S_coord_sd": 0.0,
+        "sigma_theta": 35.51207,
+        "sigma_theta_sd": 0.0,
+        "q_tet": 0.0,
+        "q_tet_sd": 0.0,
+        "anharm_asym": 0.00364,
+        "anharm_asym_sd": 0.0,
+        "angSD_over_LambdaDW": 9.78469,
+        "angSD_over_VarLnH": 30.24518,
+        "KG_times_Z": 73.9538
+      },
+      "tau_pts": [
+        [
+          1.4,
+          7.8124
+        ],
+        [
+          1.1,
+          9.055
+        ],
+        [
+          0.9,
+          9.9214
+        ],
+        [
+          0.78,
+          10.6999
+        ],
+        [
+          0.7,
+          11.8146
+        ],
+        [
+          0.64,
+          12.2708
+        ],
+        [
+          0.59,
+          12.0865
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.04896,
+      "iso_propensity": {
+        "mean_disp": 0.053,
+        "r_nn": 0.9381,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.5045,
+        "best_rho_real": 0.4979,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": 0.1933,
+            "rho_real": 0.4979,
+            "rho_within_species": 0.5045
+          },
+          "1.0rnn": {
+            "rho_mw": 0.2645,
+            "rho_real": 0.4075,
+            "rho_within_species": 0.4302
+          },
+          "1.5rnn": {
+            "rho_mw": 0.2344,
+            "rho_real": 0.3535,
+            "rho_within_species": 0.3741
+          },
+          "2.0rnn": {
+            "rho_mw": 0.2162,
+            "rho_real": 0.3293,
+            "rho_within_species": 0.3503
+          },
+          "2.5rnn": {
+            "rho_mw": 0.2089,
+            "rho_real": 0.3139,
+            "rho_within_species": 0.3361
+          },
+          "3.2rnn": {
+            "rho_mw": 0.2009,
+            "rho_real": 0.3013,
+            "rho_within_species": 0.3248
+          }
+        }
+      }
+    },
+    {
+      "name": "BKS_SiO2",
+      "family": "BKS",
+      "N": 300,
+      "rho_eq": 0.0662,
+      "elapsed_s": 1255.6,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.27245,
+        "sk10_sk50_sd": 0.00283,
+        "var_ln_H": 2.2759,
+        "var_ln_H_sd": 0.05284,
+        "lambda_dw_H": 8.73294,
+        "lambda_dw_H_sd": 0.55523,
+        "lambda_dw_H05": 4.52323,
+        "lambda_dw_H05_sd": 0.1099,
+        "pr_H": 0.47928,
+        "pr_H_sd": 0.02353,
+        "w10_w50": 0.27629,
+        "w10_w50_sd": 0.00312,
+        "w20_w80": 0.26332,
+        "w20_w80_sd": 0.00293,
+        "var_ln_D": 2.18747,
+        "var_ln_D_sd": 0.05155,
+        "lambda_dw": 8.36705,
+        "lambda_dw_sd": 0.52994,
+        "lambda_dw_05": 4.26978,
+        "lambda_dw_05_sd": 0.10117,
+        "lambda_w": 6.36053,
+        "lambda_w_sd": 0.38458,
+        "pr_low5": 0.5081,
+        "pr_low5_sd": 0.02022,
+        "K_born": 1.19458,
+        "K_born_sd": 0.00502,
+        "K_rel": 0.3658,
+        "K_rel_sd": 0.03524,
+        "G_born": 0.72479,
+        "G_born_sd": 0.01282,
+        "G_rel": 0.21816,
+        "G_rel_sd": 0.01719,
+        "f_na": 0.6987,
+        "f_na_sd": 0.02718,
+        "KG_ratio": 1.67699,
+        "KG_ratio_sd": 0.09871,
+        "Pi_C": 0.01032,
+        "Pi_C_sd": 0.09871,
+        "gamma_G_low": -1.50549,
+        "gamma_G_low_sd": 5.59612,
+        "Z_bond": 2.67,
+        "Z_bond_sd": 0.00797,
+        "S_coord": 0.72849,
+        "S_coord_sd": 0.02321,
+        "sigma_theta": 19.83776,
+        "sigma_theta_sd": 0.34469,
+        "q_tet": 0.97053,
+        "q_tet_sd": 0.00262,
+        "anharm_asym": 0.00644,
+        "anharm_asym_sd": 0.00598,
+        "angSD_over_LambdaDW": 2.37094,
+        "angSD_over_VarLnH": 8.71645,
+        "KG_times_Z": 4.47756
+      },
+      "tau_pts": [
+        [
+          0.448101,
+          81.6966
+        ],
+        [
+          0.379163,
+          234.032
+        ],
+        [
+          0.327459,
+          463.9335
+        ],
+        [
+          0.292989,
+          763.7707
+        ],
+        [
+          0.267137,
+          1052.6688
+        ],
+        [
+          0.245594,
+          1357.5952
+        ],
+        [
+          0.228359,
+          1681.395
+        ]
+      ],
+      "m_myega_16dec": 16.0,
+      "curvature_c_over_Tg": 0.0,
+      "Tg_comp": 0.114548,
+      "iso_propensity": {
+        "mean_disp": 0.7668,
+        "r_nn": 1.5676,
+        "best_cg_scale": "0.0rnn",
+        "best_rho_within": 0.1202,
+        "best_rho_real": 0.2656,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": -0.0125,
+            "rho_real": 0.2656,
+            "rho_within_species": 0.1202
+          },
+          "1.0rnn": {
+            "rho_mw": 0.0435,
+            "rho_real": 0.092,
+            "rho_within_species": 0.0599
+          },
+          "1.5rnn": {
+            "rho_mw": 0.0224,
+            "rho_real": 0.0495,
+            "rho_within_species": 0.0369
+          },
+          "2.0rnn": {
+            "rho_mw": 0.0128,
+            "rho_real": 0.0326,
+            "rho_within_species": 0.0306
+          },
+          "2.5rnn": {
+            "rho_mw": 0.0051,
+            "rho_real": 0.0221,
+            "rho_within_species": 0.0218
+          },
+          "3.2rnn": {
+            "rho_mw": 0.0004,
+            "rho_real": 0.0163,
+            "rho_within_species": 0.0161
+          }
+        }
+      }
+    },
+    {
+      "name": "EAM_Cu50Zr50",
+      "family": "EAM",
+      "N": 256,
+      "rho_eq": 0.057,
+      "elapsed_s": 709.6,
+      "M_IS": 8,
+      "is_metrics": {
+        "sk10_sk50": 0.42756,
+        "sk10_sk50_sd": 0.00701,
+        "var_ln_H": 1.23046,
+        "var_ln_H_sd": 0.05463,
+        "lambda_dw_H": 12.34959,
+        "lambda_dw_H_sd": 16.4688,
+        "lambda_dw_H05": 2.13963,
+        "lambda_dw_H05_sd": 0.04482,
+        "pr_H": 0.38304,
+        "pr_H_sd": 0.01762,
+        "w10_w50": 0.42936,
+        "w10_w50_sd": 0.00651,
+        "w20_w80": 0.41042,
+        "w20_w80_sd": 0.00453,
+        "var_ln_D": 1.22049,
+        "var_ln_D_sd": 0.05027,
+        "lambda_dw": 12.70533,
+        "lambda_dw_sd": 17.19611,
+        "lambda_dw_05": 2.12345,
+        "lambda_dw_05_sd": 0.03918,
+        "lambda_w": 10.65026,
+        "lambda_w_sd": 14.43758,
+        "pr_low5": 0.40339,
+        "pr_low5_sd": 0.00894,
+        "K_born": 0.58206,
+        "K_born_sd": 0.01146,
+        "K_rel": -17.67573,
+        "K_rel_sd": 31.758,
+        "G_born": 0.21164,
+        "G_born_sd": 0.00812,
+        "G_rel": -19.59758,
+        "G_rel_sd": 33.68574,
+        "f_na": 92.36114,
+        "f_na_sd": 159.30099,
+        "KG_ratio": -17804923.05832,
+        "KG_ratio_sd": 31674920.45641,
+        "Pi_C": -17804924.72499,
+        "Pi_C_sd": 31674920.45641,
+        "gamma_G_low": -7.82254,
+        "gamma_G_low_sd": 18.49934,
+        "Z_bond": 12.22266,
+        "Z_bond_sd": 0.06496,
+        "S_coord": 2.04445,
+        "S_coord_sd": 0.03529,
+        "sigma_theta": 34.6369,
+        "sigma_theta_sd": 0.02768,
+        "q_tet": 0.0,
+        "q_tet_sd": 0.0,
+        "anharm_asym": 0.08802,
+        "anharm_asym_sd": 0.12746,
+        "angSD_over_LambdaDW": 2.72617,
+        "angSD_over_VarLnH": 28.14955,
+        "KG_times_Z": -217623520.86801
+      },
+      "tau_pts": [
+        [
+          0.206816,
+          33.7944
+        ],
+        [
+          0.172347,
+          48.0653
+        ],
+        [
+          0.146495,
+          71.7161
+        ],
+        [
+          0.127537,
+          104.4965
+        ],
+        [
+          0.113749,
+          137.3382
+        ],
+        [
+          0.103408,
+          192.1827
+        ],
+        [
+          0.094791,
+          308.4434
+        ]
+      ],
+      "m_myega_16dec": 23.84,
+      "curvature_c_over_Tg": 0.4899,
+      "Tg_comp": 0.042132,
+      "iso_propensity": {
+        "mean_disp": 1.8996,
+        "r_nn": 2.3251,
+        "best_cg_scale": "1.0rnn",
+        "best_rho_within": 0.2499,
+        "best_rho_real": 0.1923,
+        "cg_curve": {
+          "0.0rnn": {
+            "rho_mw": -0.0331,
+            "rho_real": 0.1649,
+            "rho_within_species": 0.1963
+          },
+          "1.0rnn": {
+            "rho_mw": 0.1246,
+            "rho_real": 0.1923,
+            "rho_within_species": 0.2499
+          },
+          "1.5rnn": {
+            "rho_mw": 0.1295,
+            "rho_real": 0.1851,
+            "rho_within_species": 0.2397
+          },
+          "2.0rnn": {
+            "rho_mw": 0.1323,
+            "rho_real": 0.18,
+            "rho_within_species": 0.233
+          },
+          "2.5rnn": {
+            "rho_mw": 0.1325,
+            "rho_real": 0.1765,
+            "rho_within_species": 0.2312
+          },
+          "3.2rnn": {
+            "rho_mw": 0.1316,
+            "rho_real": 0.1714,
+            "rho_within_species": 0.2266
+          }
+        }
+      }
+    }
+  ]
+}

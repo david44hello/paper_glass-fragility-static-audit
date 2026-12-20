@@ -1,0 +1,1451 @@
+{
+  "version": "0.10",
+  "n_total": 53,
+  "n_inorganic": 47,
+  "n_molecular": 6,
+  "bonding_class_counts": {
+    "chalcogenide": 6,
+    "covalent_oxide": 5,
+    "ionic_halide": 3,
+    "metallic": 13,
+    "modified_oxide": 16,
+    "molecular": 6,
+    "phase_change": 4
+  },
+  "novikov_sokolov_exp_baseline": {
+    "n_inorganic": 47,
+    "KG_vs_m_all": {
+      "pearson_r": 0.2447,
+      "p_r": 0.09742758085041857,
+      "spearman_rho": 0.4971,
+      "p_rho": 0.000378731317599709
+    },
+    "nu_vs_m_all": {
+      "pearson_r": 0.3876,
+      "p_r": 0.007100510177491699
+    },
+    "KG_vs_m_nonmetallic": {
+      "n": 34,
+      "pearson_r": 0.6369,
+      "spearman_rho": 0.6398
+    },
+    "KG_vs_m_metallic": {
+      "n": 13,
+      "pearson_r": 0.4881,
+      "spearman_rho": 0.3686
+    }
+  },
+  "materials": [
+    {
+      "id": "SiO2",
+      "name": "SiO2",
+      "bonding_class": "covalent_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Si": 1,
+        "O": 2
+      },
+      "atom_counts": {
+        "Si": 60,
+        "O": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.9608,
+      "m_exp": 20.0,
+      "m_alt": null,
+      "Tg_K": 1480.0,
+      "Tm_K": 1996.0,
+      "T_melt_K": 3992.0,
+      "rho_g_cm3": 2.2,
+      "KG_exp": 1.18,
+      "nu_exp": 0.17,
+      "sources": "WAR06; NS04; RB84"
+    },
+    {
+      "id": "GeO2",
+      "name": "GeO2",
+      "bonding_class": "covalent_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 1,
+        "O": 2
+      },
+      "atom_counts": {
+        "Ge": 60,
+        "O": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.1879,
+      "m_exp": 20.0,
+      "m_alt": null,
+      "Tg_K": 810.0,
+      "Tm_K": 1389.0,
+      "T_melt_K": 2778.0,
+      "rho_g_cm3": 3.65,
+      "KG_exp": 1.3,
+      "nu_exp": 0.194,
+      "sources": "WAR06; NS04; SciGlass"
+    },
+    {
+      "id": "P2O5",
+      "name": "P2O5",
+      "bonding_class": "covalent_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "P": 2,
+        "O": 5
+      },
+      "atom_counts": {
+        "P": 52,
+        "O": 130
+      },
+      "n_atoms": 182,
+      "box_L_A": 13.6871,
+      "m_exp": 20.0,
+      "m_alt": null,
+      "Tg_K": 590.0,
+      "Tm_K": 835.0,
+      "T_melt_K": 1862.0,
+      "rho_g_cm3": 2.39,
+      "KG_exp": 1.75,
+      "nu_exp": 0.26,
+      "sources": "WAR06; Sidebottom25"
+    },
+    {
+      "id": "As2O3",
+      "name": "As2O3",
+      "bonding_class": "covalent_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "As": 2,
+        "O": 3
+      },
+      "atom_counts": {
+        "As": 72,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.678,
+      "m_exp": 30.0,
+      "m_alt": null,
+      "Tg_K": 435.0,
+      "Tm_K": 586.0,
+      "T_melt_K": 1583.0,
+      "rho_g_cm3": 3.74,
+      "KG_exp": 1.72,
+      "nu_exp": 0.256,
+      "sources": "WAR06; Sidebottom25"
+    },
+    {
+      "id": "B2O3",
+      "name": "B2O3",
+      "bonding_class": "covalent_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "B": 2,
+        "O": 3
+      },
+      "atom_counts": {
+        "B": 72,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.1265,
+      "m_exp": 32.0,
+      "m_alt": 36.0,
+      "Tg_K": 554.0,
+      "Tm_K": 723.0,
+      "T_melt_K": 1797.2,
+      "rho_g_cm3": 1.84,
+      "KG_exp": 1.96,
+      "nu_exp": 0.282,
+      "sources": "WAR06; NS04; Sidebottom25"
+    },
+    {
+      "id": "GeSe2",
+      "name": "GeSe2",
+      "bonding_class": "chalcogenide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 1,
+        "Se": 2
+      },
+      "atom_counts": {
+        "Ge": 60,
+        "Se": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.4143,
+      "m_exp": 31.0,
+      "m_alt": 27.0,
+      "Tg_K": 665.0,
+      "Tm_K": 1013.0,
+      "T_melt_K": 2026.0,
+      "rho_g_cm3": 4.35,
+      "KG_exp": 1.94,
+      "nu_exp": 0.28,
+      "sources": "WAR06; NS04; SciGlass"
+    },
+    {
+      "id": "GeS2",
+      "name": "GeS2",
+      "bonding_class": "chalcogenide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 1,
+        "S": 2
+      },
+      "atom_counts": {
+        "Ge": 60,
+        "S": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.0477,
+      "m_exp": 31.0,
+      "m_alt": null,
+      "Tg_K": 768.0,
+      "Tm_K": 1113.0,
+      "T_melt_K": 2226.0,
+      "rho_g_cm3": 2.75,
+      "KG_exp": 1.85,
+      "nu_exp": 0.271,
+      "sources": "WAR06; SciGlass"
+    },
+    {
+      "id": "GeSe4",
+      "name": "GeSe4",
+      "bonding_class": "chalcogenide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 1,
+        "Se": 4
+      },
+      "atom_counts": {
+        "Ge": 36,
+        "Se": 144
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.4645,
+      "m_exp": 35.0,
+      "m_alt": null,
+      "Tg_K": 436.0,
+      "Tm_K": 750.0,
+      "T_melt_K": 1584.8,
+      "rho_g_cm3": 4.36,
+      "KG_exp": 2.13,
+      "nu_exp": 0.297,
+      "sources": "Sidebottom25; NS04"
+    },
+    {
+      "id": "As2S3",
+      "name": "As2S3",
+      "bonding_class": "chalcogenide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "As": 2,
+        "S": 3
+      },
+      "atom_counts": {
+        "As": 72,
+        "S": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 16.6262,
+      "m_exp": 36.0,
+      "m_alt": null,
+      "Tg_K": 468.0,
+      "Tm_K": 583.0,
+      "T_melt_K": 1642.4,
+      "rho_g_cm3": 3.2,
+      "KG_exp": 2.1,
+      "nu_exp": 0.295,
+      "sources": "WAR06; NS04; Sidebottom25"
+    },
+    {
+      "id": "As2Se3",
+      "name": "As2Se3",
+      "bonding_class": "chalcogenide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "As": 2,
+        "Se": 3
+      },
+      "atom_counts": {
+        "As": 72,
+        "Se": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.1047,
+      "m_exp": 40.0,
+      "m_alt": 38.0,
+      "Tg_K": 455.0,
+      "Tm_K": 650.0,
+      "T_melt_K": 1619.0,
+      "rho_g_cm3": 4.62,
+      "KG_exp": 2.02,
+      "nu_exp": 0.287,
+      "sources": "WAR06; NS04; Sidebottom25"
+    },
+    {
+      "id": "Se",
+      "name": "Se",
+      "bonding_class": "chalcogenide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Se": 1
+      },
+      "atom_counts": {
+        "Se": 180
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.6678,
+      "m_exp": 87.0,
+      "m_alt": null,
+      "Tg_K": 307.0,
+      "Tm_K": 494.0,
+      "T_melt_K": 1352.6,
+      "rho_g_cm3": 4.28,
+      "KG_exp": 2.48,
+      "nu_exp": 0.323,
+      "sources": "WAR06; NS04; Sidebottom25"
+    },
+    {
+      "id": "NaAlSi3O8",
+      "name": "Albite (NaAlSi3O8)",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Na": 1,
+        "Al": 1,
+        "Si": 3,
+        "O": 8
+      },
+      "atom_counts": {
+        "Na": 14,
+        "Al": 14,
+        "Si": 42,
+        "O": 112
+      },
+      "n_atoms": 182,
+      "box_L_A": 13.6822,
+      "m_exp": 28.0,
+      "m_alt": null,
+      "Tg_K": 1090.0,
+      "Tm_K": 1391.0,
+      "T_melt_K": 2782.0,
+      "rho_g_cm3": 2.38,
+      "KG_exp": 1.56,
+      "nu_exp": 0.236,
+      "sources": "WAR06; RB84; SciGlass"
+    },
+    {
+      "id": "Na2Si3O7",
+      "name": "Na2Si3O7",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Na": 2,
+        "Si": 3,
+        "O": 7
+      },
+      "atom_counts": {
+        "Na": 30,
+        "Si": 45,
+        "O": 105
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.5411,
+      "m_exp": 40.0,
+      "m_alt": null,
+      "Tg_K": 740.0,
+      "Tm_K": 1066.0,
+      "T_melt_K": 2132.0,
+      "rho_g_cm3": 2.43,
+      "KG_exp": 1.48,
+      "nu_exp": 0.224,
+      "sources": "Sidebottom25; RB85"
+    },
+    {
+      "id": "K2Si2O5",
+      "name": "K2Si2O5",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "K": 2,
+        "Si": 2,
+        "O": 5
+      },
+      "atom_counts": {
+        "K": 40,
+        "Si": 40,
+        "O": 100
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.2505,
+      "m_exp": 42.0,
+      "m_alt": null,
+      "Tg_K": 770.0,
+      "Tm_K": 1318.0,
+      "T_melt_K": 2636.0,
+      "rho_g_cm3": 2.46,
+      "KG_exp": 1.65,
+      "nu_exp": 0.248,
+      "sources": "Sidebottom25; RB85"
+    },
+    {
+      "id": "Na2Si2O5",
+      "name": "Na2Si2O5",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Na": 2,
+        "Si": 2,
+        "O": 5
+      },
+      "atom_counts": {
+        "Na": 40,
+        "Si": 40,
+        "O": 100
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.4431,
+      "m_exp": 45.0,
+      "m_alt": null,
+      "Tg_K": 725.0,
+      "Tm_K": 1147.0,
+      "T_melt_K": 2294.0,
+      "rho_g_cm3": 2.49,
+      "KG_exp": 1.54,
+      "nu_exp": 0.233,
+      "sources": "WAR06; RB85"
+    },
+    {
+      "id": "ZnP2O6",
+      "name": "Zn(PO3)2",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Zn": 1,
+        "P": 2,
+        "O": 6
+      },
+      "atom_counts": {
+        "Zn": 20,
+        "P": 40,
+        "O": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.8034,
+      "m_exp": 45.0,
+      "m_alt": null,
+      "Tg_K": 785.0,
+      "Tm_K": 1135.0,
+      "T_melt_K": 2270.0,
+      "rho_g_cm3": 2.82,
+      "KG_exp": 1.78,
+      "nu_exp": 0.264,
+      "sources": "Sidebottom25; SciGlass"
+    },
+    {
+      "id": "Li2Si2O5",
+      "name": "Li2Si2O5",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Li": 2,
+        "Si": 2,
+        "O": 5
+      },
+      "atom_counts": {
+        "Li": 40,
+        "Si": 40,
+        "O": 100
+      },
+      "n_atoms": 180,
+      "box_L_A": 12.8473,
+      "m_exp": 52.0,
+      "m_alt": null,
+      "Tg_K": 725.0,
+      "Tm_K": 1307.0,
+      "T_melt_K": 2614.0,
+      "rho_g_cm3": 2.35,
+      "KG_exp": 1.45,
+      "nu_exp": 0.22,
+      "sources": "WAR06; Sidebottom25"
+    },
+    {
+      "id": "PbSiO3",
+      "name": "PbSiO3",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Pb": 1,
+        "Si": 1,
+        "O": 3
+      },
+      "atom_counts": {
+        "Pb": 36,
+        "Si": 36,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.1716,
+      "m_exp": 52.0,
+      "m_alt": null,
+      "Tg_K": 680.0,
+      "Tm_K": 1037.0,
+      "T_melt_K": 2074.0,
+      "rho_g_cm3": 5.95,
+      "KG_exp": 2.08,
+      "nu_exp": 0.293,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "CaAl2Si2O8",
+      "name": "Anorthite (CaAl2Si2O8)",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ca": 1,
+        "Al": 2,
+        "Si": 2,
+        "O": 8
+      },
+      "atom_counts": {
+        "Ca": 14,
+        "Al": 28,
+        "Si": 28,
+        "O": 112
+      },
+      "n_atoms": 182,
+      "box_L_A": 13.3801,
+      "m_exp": 54.0,
+      "m_alt": 53.0,
+      "Tg_K": 1115.0,
+      "Tm_K": 1830.0,
+      "T_melt_K": 3660.0,
+      "rho_g_cm3": 2.7,
+      "KG_exp": 1.88,
+      "nu_exp": 0.274,
+      "sources": "WAR06; RB84; NS04"
+    },
+    {
+      "id": "MgSiO3",
+      "name": "MgSiO3",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Mg": 1,
+        "Si": 1,
+        "O": 3
+      },
+      "atom_counts": {
+        "Mg": 36,
+        "Si": 36,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 12.9551,
+      "m_exp": 55.0,
+      "m_alt": null,
+      "Tg_K": 1060.0,
+      "Tm_K": 1830.0,
+      "T_melt_K": 3660.0,
+      "rho_g_cm3": 2.76,
+      "KG_exp": 1.68,
+      "nu_exp": 0.251,
+      "sources": "RB84; SciGlass"
+    },
+    {
+      "id": "Na2B4O7",
+      "name": "Na2B4O7",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Na": 2,
+        "B": 4,
+        "O": 7
+      },
+      "atom_counts": {
+        "Na": 28,
+        "B": 56,
+        "O": 98
+      },
+      "n_atoms": 182,
+      "box_L_A": 12.5438,
+      "m_exp": 55.0,
+      "m_alt": null,
+      "Tg_K": 745.0,
+      "Tm_K": 1016.0,
+      "T_melt_K": 2141.0,
+      "rho_g_cm3": 2.37,
+      "KG_exp": 1.98,
+      "nu_exp": 0.284,
+      "sources": "WAR06; Sidebottom25"
+    },
+    {
+      "id": "CaSiO3",
+      "name": "CaSiO3",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ca": 1,
+        "Si": 1,
+        "O": 3
+      },
+      "atom_counts": {
+        "Ca": 36,
+        "Si": 36,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.3784,
+      "m_exp": 59.0,
+      "m_alt": null,
+      "Tg_K": 1030.0,
+      "Tm_K": 1817.0,
+      "T_melt_K": 3634.0,
+      "rho_g_cm3": 2.9,
+      "KG_exp": 1.8,
+      "nu_exp": 0.266,
+      "sources": "WAR06; RB84"
+    },
+    {
+      "id": "CaMgSi2O6",
+      "name": "Diopside (CaMgSi2O6)",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ca": 1,
+        "Mg": 1,
+        "Si": 2,
+        "O": 6
+      },
+      "atom_counts": {
+        "Ca": 18,
+        "Mg": 18,
+        "Si": 36,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.1445,
+      "m_exp": 59.0,
+      "m_alt": null,
+      "Tg_K": 995.0,
+      "Tm_K": 1665.0,
+      "T_melt_K": 3330.0,
+      "rho_g_cm3": 2.85,
+      "KG_exp": 1.82,
+      "nu_exp": 0.268,
+      "sources": "WAR06; RB84"
+    },
+    {
+      "id": "Na2SiO3",
+      "name": "Na2SiO3",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Na": 2,
+        "Si": 1,
+        "O": 3
+      },
+      "atom_counts": {
+        "Na": 60,
+        "Si": 30,
+        "O": 90
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.3425,
+      "m_exp": 60.0,
+      "m_alt": null,
+      "Tg_K": 685.0,
+      "Tm_K": 1362.0,
+      "T_melt_K": 2724.0,
+      "rho_g_cm3": 2.56,
+      "KG_exp": 1.7,
+      "nu_exp": 0.254,
+      "sources": "WAR06; RB85"
+    },
+    {
+      "id": "Li2B4O7",
+      "name": "Li2B4O7",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Li": 2,
+        "B": 4,
+        "O": 7
+      },
+      "atom_counts": {
+        "Li": 28,
+        "B": 56,
+        "O": 98
+      },
+      "n_atoms": 182,
+      "box_L_A": 12.0624,
+      "m_exp": 60.0,
+      "m_alt": null,
+      "Tg_K": 765.0,
+      "Tm_K": 1190.0,
+      "T_melt_K": 2380.0,
+      "rho_g_cm3": 2.24,
+      "KG_exp": 1.86,
+      "nu_exp": 0.272,
+      "sources": "Sidebottom25; SciGlass"
+    },
+    {
+      "id": "NaPO3",
+      "name": "NaPO3",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Na": 1,
+        "P": 1,
+        "O": 3
+      },
+      "atom_counts": {
+        "Na": 36,
+        "P": 36,
+        "O": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.4952,
+      "m_exp": 68.0,
+      "m_alt": null,
+      "Tg_K": 555.0,
+      "Tm_K": 901.0,
+      "T_melt_K": 1802.0,
+      "rho_g_cm3": 2.48,
+      "KG_exp": 2.15,
+      "nu_exp": 0.299,
+      "sources": "WAR06; Sidebottom25"
+    },
+    {
+      "id": "CaAl2O4",
+      "name": "CaAl2O4",
+      "bonding_class": "modified_oxide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ca": 1,
+        "Al": 2,
+        "O": 4
+      },
+      "atom_counts": {
+        "Ca": 26,
+        "Al": 52,
+        "O": 104
+      },
+      "n_atoms": 182,
+      "box_L_A": 13.3003,
+      "m_exp": 73.0,
+      "m_alt": 68.0,
+      "Tg_K": 1178.0,
+      "Tm_K": 1878.0,
+      "T_melt_K": 3756.0,
+      "rho_g_cm3": 2.9,
+      "KG_exp": 2.05,
+      "nu_exp": 0.29,
+      "sources": "WAR06; SciGlass"
+    },
+    {
+      "id": "BeF2",
+      "name": "BeF2",
+      "bonding_class": "ionic_halide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Be": 1,
+        "F": 2
+      },
+      "atom_counts": {
+        "Be": 60,
+        "F": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.3017,
+      "m_exp": 24.0,
+      "m_alt": 20.0,
+      "Tg_K": 592.0,
+      "Tm_K": 828.0,
+      "T_melt_K": 1865.6,
+      "rho_g_cm3": 1.99,
+      "KG_exp": 1.09,
+      "nu_exp": 0.149,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "ZnCl2",
+      "name": "ZnCl2",
+      "bonding_class": "ionic_halide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Zn": 1,
+        "Cl": 2
+      },
+      "atom_counts": {
+        "Zn": 60,
+        "Cl": 120
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.1115,
+      "m_exp": 30.0,
+      "m_alt": 43.0,
+      "Tg_K": 380.0,
+      "Tm_K": 591.0,
+      "T_melt_K": 1484.0,
+      "rho_g_cm3": 2.71,
+      "KG_exp": 1.85,
+      "nu_exp": 0.271,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "CKN",
+      "name": "Ca0.4K0.6(NO3)1.4",
+      "bonding_class": "ionic_halide",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ca": 2,
+        "K": 3,
+        "N": 7,
+        "O": 21
+      },
+      "atom_counts": {
+        "Ca": 11,
+        "K": 16,
+        "N": 38,
+        "O": 115
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.7845,
+      "m_exp": 93.0,
+      "m_alt": null,
+      "Tg_K": 333.0,
+      "Tm_K": 438.0,
+      "T_melt_K": 1399.4,
+      "rho_g_cm3": 2.18,
+      "KG_exp": 3.55,
+      "nu_exp": 0.371,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "Ge15Te85",
+      "name": "Ge15Te85",
+      "bonding_class": "phase_change",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 15,
+        "Te": 85
+      },
+      "atom_counts": {
+        "Ge": 27,
+        "Te": 153
+      },
+      "n_atoms": 180,
+      "box_L_A": 18.1669,
+      "m_exp": 88.0,
+      "m_alt": null,
+      "Tg_K": 403.0,
+      "Tm_K": 658.0,
+      "T_melt_K": 1525.4,
+      "rho_g_cm3": 5.95,
+      "KG_exp": 2.16,
+      "nu_exp": 0.3,
+      "sources": "Wei19; Orava16"
+    },
+    {
+      "id": "Ge2Sb2Te5",
+      "name": "Ge2Sb2Te5",
+      "bonding_class": "phase_change",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 2,
+        "Sb": 2,
+        "Te": 5
+      },
+      "atom_counts": {
+        "Ge": 40,
+        "Sb": 40,
+        "Te": 100
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.9765,
+      "m_exp": 90.0,
+      "m_alt": null,
+      "Tg_K": 383.0,
+      "Tm_K": 889.0,
+      "T_melt_K": 1778.0,
+      "rho_g_cm3": 5.87,
+      "KG_exp": 2.41,
+      "nu_exp": 0.318,
+      "sources": "Orava12; Wei19"
+    },
+    {
+      "id": "Sb2Te3",
+      "name": "Sb2Te3",
+      "bonding_class": "phase_change",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Sb": 2,
+        "Te": 3
+      },
+      "atom_counts": {
+        "Sb": 72,
+        "Te": 108
+      },
+      "n_atoms": 180,
+      "box_L_A": 18.3093,
+      "m_exp": 105.0,
+      "m_alt": null,
+      "Tg_K": 350.0,
+      "Tm_K": 891.0,
+      "T_melt_K": 1782.0,
+      "rho_g_cm3": 6.1,
+      "KG_exp": 2.33,
+      "nu_exp": 0.312,
+      "sources": "Zhao24; Wei19"
+    },
+    {
+      "id": "GeTe",
+      "name": "GeTe",
+      "bonding_class": "phase_change",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ge": 1,
+        "Te": 1
+      },
+      "atom_counts": {
+        "Ge": 90,
+        "Te": 90
+      },
+      "n_atoms": 180,
+      "box_L_A": 17.4828,
+      "m_exp": 131.0,
+      "m_alt": null,
+      "Tg_K": 418.0,
+      "Tm_K": 997.0,
+      "T_melt_K": 1994.0,
+      "rho_g_cm3": 5.6,
+      "KG_exp": 2.1,
+      "nu_exp": 0.295,
+      "sources": "Wei19; Zhao24"
+    },
+    {
+      "id": "La55Al25Ni20",
+      "name": "La55Al25Ni20",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "La": 55,
+        "Al": 25,
+        "Ni": 20
+      },
+      "atom_counts": {
+        "La": 99,
+        "Al": 45,
+        "Ni": 36
+      },
+      "n_atoms": 180,
+      "box_L_A": 16.7823,
+      "m_exp": 35.0,
+      "m_alt": null,
+      "Tg_K": 476.0,
+      "Tm_K": 941.0,
+      "T_melt_K": 1882.0,
+      "rho_g_cm3": 6.0,
+      "KG_exp": 2.66,
+      "nu_exp": 0.333,
+      "sources": "Wang12; Senkov07"
+    },
+    {
+      "id": "Pd40Ni40P20",
+      "name": "Pd40Ni40P20",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Pd": 40,
+        "Ni": 40,
+        "P": 20
+      },
+      "atom_counts": {
+        "Pd": 72,
+        "Ni": 72,
+        "P": 36
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.2132,
+      "m_exp": 41.0,
+      "m_alt": null,
+      "Tg_K": 576.0,
+      "Tm_K": 970.0,
+      "T_melt_K": 1940.0,
+      "rho_g_cm3": 9.36,
+      "KG_exp": 4.86,
+      "nu_exp": 0.403,
+      "sources": "WAR06; Wang12"
+    },
+    {
+      "id": "Mg65Cu25Y10",
+      "name": "Mg65Cu25Y10",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Mg": 65,
+        "Cu": 25,
+        "Y": 10
+      },
+      "atom_counts": {
+        "Mg": 117,
+        "Cu": 45,
+        "Y": 18
+      },
+      "n_atoms": 180,
+      "box_L_A": 15.4633,
+      "m_exp": 45.0,
+      "m_alt": null,
+      "Tg_K": 413.0,
+      "Tm_K": 730.0,
+      "T_melt_K": 1543.4,
+      "rho_g_cm3": 3.28,
+      "KG_exp": 2.31,
+      "nu_exp": 0.311,
+      "sources": "Busch07; Wang12"
+    },
+    {
+      "id": "Vit105",
+      "name": "Zr52.5Cu17.9Ni14.6Al10Ti5",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Zr": 52.5,
+        "Cu": 17.9,
+        "Ni": 14.6,
+        "Al": 10.0,
+        "Ti": 5.0
+      },
+      "atom_counts": {
+        "Zr": 95,
+        "Cu": 32,
+        "Ni": 26,
+        "Al": 18,
+        "Ti": 9
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.9205,
+      "m_exp": 45.0,
+      "m_alt": null,
+      "Tg_K": 675.0,
+      "Tm_K": 1093.0,
+      "T_melt_K": 2186.0,
+      "rho_g_cm3": 6.57,
+      "KG_exp": 3.45,
+      "nu_exp": 0.368,
+      "sources": "Wang12; Senkov07"
+    },
+    {
+      "id": "Cu46Zr46Al8",
+      "name": "Cu46Zr46Al8",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Cu": 46,
+        "Zr": 46,
+        "Al": 8
+      },
+      "atom_counts": {
+        "Cu": 83,
+        "Zr": 83,
+        "Al": 14
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.5833,
+      "m_exp": 46.0,
+      "m_alt": null,
+      "Tg_K": 705.0,
+      "Tm_K": 1163.0,
+      "T_melt_K": 2326.0,
+      "rho_g_cm3": 7.08,
+      "KG_exp": 3.13,
+      "nu_exp": 0.355,
+      "sources": "Wang12; Senkov07"
+    },
+    {
+      "id": "Vit1",
+      "name": "Zr41.2Ti13.8Cu12.5Ni10Be22.5",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Zr": 41.2,
+        "Ti": 13.8,
+        "Cu": 12.5,
+        "Ni": 10.0,
+        "Be": 22.5
+      },
+      "atom_counts": {
+        "Zr": 74,
+        "Ti": 25,
+        "Cu": 23,
+        "Ni": 18,
+        "Be": 40
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.3136,
+      "m_exp": 48.0,
+      "m_alt": null,
+      "Tg_K": 623.0,
+      "Tm_K": 993.0,
+      "T_melt_K": 1986.0,
+      "rho_g_cm3": 6.13,
+      "KG_exp": 3.05,
+      "nu_exp": 0.352,
+      "sources": "WAR06; Busch07; Wang12"
+    },
+    {
+      "id": "Au49BMG",
+      "name": "Au49Ag5.5Pd2.3Cu26.9Si16.3",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Au": 49.0,
+        "Ag": 5.5,
+        "Pd": 2.3,
+        "Cu": 26.9,
+        "Si": 16.3
+      },
+      "atom_counts": {
+        "Au": 88,
+        "Ag": 10,
+        "Pd": 4,
+        "Cu": 49,
+        "Si": 29
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.826,
+      "m_exp": 52.0,
+      "m_alt": null,
+      "Tg_K": 401.0,
+      "Tm_K": 644.0,
+      "T_melt_K": 1521.8,
+      "rho_g_cm3": 11.6,
+      "KG_exp": 4.98,
+      "nu_exp": 0.406,
+      "sources": "Schroers05; Wang12"
+    },
+    {
+      "id": "Fe80B20",
+      "name": "Fe80B20",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Fe": 80,
+        "B": 20
+      },
+      "atom_counts": {
+        "Fe": 144,
+        "B": 36
+      },
+      "n_atoms": 180,
+      "box_L_A": 12.3735,
+      "m_exp": 53.0,
+      "m_alt": null,
+      "Tg_K": 714.0,
+      "Tm_K": 1447.0,
+      "T_melt_K": 2894.0,
+      "rho_g_cm3": 7.39,
+      "KG_exp": 2.17,
+      "nu_exp": 0.3,
+      "sources": "Wang12; NS04"
+    },
+    {
+      "id": "Cu64Zr36",
+      "name": "Cu64Zr36",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Cu": 64,
+        "Zr": 36
+      },
+      "atom_counts": {
+        "Cu": 115,
+        "Zr": 65
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.2228,
+      "m_exp": 57.0,
+      "m_alt": 52.0,
+      "Tg_K": 787.0,
+      "Tm_K": 1230.0,
+      "T_melt_K": 2460.0,
+      "rho_g_cm3": 7.64,
+      "KG_exp": 3.06,
+      "nu_exp": 0.352,
+      "sources": "Wang12; Busch07"
+    },
+    {
+      "id": "Pd40Cu30Ni10P20",
+      "name": "Pd40Cu30Ni10P20",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Pd": 40,
+        "Cu": 30,
+        "Ni": 10,
+        "P": 20
+      },
+      "atom_counts": {
+        "Pd": 72,
+        "Cu": 54,
+        "Ni": 18,
+        "P": 36
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.3395,
+      "m_exp": 59.0,
+      "m_alt": null,
+      "Tg_K": 575.0,
+      "Tm_K": 836.0,
+      "T_melt_K": 1835.0,
+      "rho_g_cm3": 9.28,
+      "KG_exp": 4.65,
+      "nu_exp": 0.399,
+      "sources": "Busch07; Wang12"
+    },
+    {
+      "id": "Cu50Zr50",
+      "name": "Cu50Zr50",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Cu": 50,
+        "Zr": 50
+      },
+      "atom_counts": {
+        "Cu": 90,
+        "Zr": 90
+      },
+      "n_atoms": 180,
+      "box_L_A": 14.6476,
+      "m_exp": 62.0,
+      "m_alt": 45.0,
+      "Tg_K": 670.0,
+      "Tm_K": 1226.0,
+      "T_melt_K": 2452.0,
+      "rho_g_cm3": 7.36,
+      "KG_exp": 3.32,
+      "nu_exp": 0.363,
+      "sources": "Wang12; Senkov07"
+    },
+    {
+      "id": "Pt57.5BMG",
+      "name": "Pt57.5Cu14.7Ni5.3P22.5",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Pt": 57.5,
+        "Cu": 14.7,
+        "Ni": 5.3,
+        "P": 22.5
+      },
+      "atom_counts": {
+        "Pt": 103,
+        "Cu": 26,
+        "Ni": 10,
+        "P": 41
+      },
+      "n_atoms": 180,
+      "box_L_A": 13.7672,
+      "m_exp": 64.0,
+      "m_alt": null,
+      "Tg_K": 508.0,
+      "Tm_K": 795.0,
+      "T_melt_K": 1714.4,
+      "rho_g_cm3": 15.02,
+      "KG_exp": 7.36,
+      "nu_exp": 0.434,
+      "sources": "Schroers04; Wang12"
+    },
+    {
+      "id": "Ni80P20",
+      "name": "Ni80P20",
+      "bonding_class": "metallic",
+      "tier": "inorganic",
+      "formula_ratios": {
+        "Ni": 80,
+        "P": 20
+      },
+      "atom_counts": {
+        "Ni": 144,
+        "P": 36
+      },
+      "n_atoms": 180,
+      "box_L_A": 12.6221,
+      "m_exp": 68.0,
+      "m_alt": 93.0,
+      "Tg_K": 618.0,
+      "Tm_K": 1153.0,
+      "T_melt_K": 2306.0,
+      "rho_g_cm3": 7.9,
+      "KG_exp": 4.8,
+      "nu_exp": 0.402,
+      "sources": "Wang12; Senkov07; Zhao24"
+    },
+    {
+      "id": "Glycerol",
+      "name": "Glycerol (C3H8O3)",
+      "bonding_class": "molecular",
+      "tier": "molecular",
+      "formula_ratios": {
+        "C": 3,
+        "H": 8,
+        "O": 3
+      },
+      "atom_counts": {
+        "C": 39,
+        "H": 104,
+        "O": 39
+      },
+      "n_atoms": 182,
+      "box_L_A": 11.6417,
+      "m_exp": 53.0,
+      "m_alt": null,
+      "Tg_K": 190.0,
+      "Tm_K": 291.0,
+      "T_melt_K": 582.0,
+      "rho_g_cm3": 1.26,
+      "KG_exp": null,
+      "nu_exp": null,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "Salol",
+      "name": "Salol (C13H10O3)",
+      "bonding_class": "molecular",
+      "tier": "molecular",
+      "formula_ratios": {
+        "C": 13,
+        "H": 10,
+        "O": 3
+      },
+      "atom_counts": {
+        "C": 90,
+        "H": 69,
+        "O": 21
+      },
+      "n_atoms": 180,
+      "box_L_A": 12.5459,
+      "m_exp": 76.0,
+      "m_alt": null,
+      "Tg_K": 220.0,
+      "Tm_K": 315.0,
+      "T_melt_K": 630.0,
+      "rho_g_cm3": 1.25,
+      "KG_exp": null,
+      "nu_exp": null,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "OTP",
+      "name": "o-Terphenyl (C18H14)",
+      "bonding_class": "molecular",
+      "tier": "molecular",
+      "formula_ratios": {
+        "C": 18,
+        "H": 14
+      },
+      "atom_counts": {
+        "C": 101,
+        "H": 79
+      },
+      "n_atoms": 180,
+      "box_L_A": 12.4589,
+      "m_exp": 81.0,
+      "m_alt": null,
+      "Tg_K": 246.0,
+      "Tm_K": 329.0,
+      "T_melt_K": 658.0,
+      "rho_g_cm3": 1.11,
+      "KG_exp": null,
+      "nu_exp": null,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "mToluidine",
+      "name": "m-Toluidine (C7H9N)",
+      "bonding_class": "molecular",
+      "tier": "molecular",
+      "formula_ratios": {
+        "C": 7,
+        "H": 9,
+        "N": 1
+      },
+      "atom_counts": {
+        "C": 77,
+        "H": 99,
+        "N": 11
+      },
+      "n_atoms": 187,
+      "box_L_A": 12.5509,
+      "m_exp": 98.0,
+      "m_alt": null,
+      "Tg_K": 187.0,
+      "Tm_K": 243.0,
+      "T_melt_K": 486.0,
+      "rho_g_cm3": 0.99,
+      "KG_exp": null,
+      "nu_exp": null,
+      "sources": "WAR06"
+    },
+    {
+      "id": "PropyleneCarb",
+      "name": "Propylene Carbonate (C4H6O3)",
+      "bonding_class": "molecular",
+      "tier": "molecular",
+      "formula_ratios": {
+        "C": 4,
+        "H": 6,
+        "O": 3
+      },
+      "atom_counts": {
+        "C": 56,
+        "H": 84,
+        "O": 42
+      },
+      "n_atoms": 182,
+      "box_L_A": 12.5523,
+      "m_exp": 104.0,
+      "m_alt": null,
+      "Tg_K": 159.0,
+      "Tm_K": 224.0,
+      "T_melt_K": 448.0,
+      "rho_g_cm3": 1.2,
+      "KG_exp": null,
+      "nu_exp": null,
+      "sources": "WAR06; NS04"
+    },
+    {
+      "id": "DSorbitol",
+      "name": "D-Sorbitol (C6H14O6)",
+      "bonding_class": "molecular",
+      "tier": "molecular",
+      "formula_ratios": {
+        "C": 6,
+        "H": 14,
+        "O": 6
+      },
+      "atom_counts": {
+        "C": 42,
+        "H": 97,
+        "O": 41
+      },
+      "n_atoms": 180,
+      "box_L_A": 11.1928,
+      "m_exp": 107.0,
+      "m_alt": null,
+      "Tg_K": 268.0,
+      "Tm_K": 368.0,
+      "T_melt_K": 736.0,
+      "rho_g_cm3": 1.49,
+      "KG_exp": null,
+      "nu_exp": null,
+      "sources": "WAR06"
+    }
+  ]
+}

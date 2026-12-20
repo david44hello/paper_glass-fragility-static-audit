@@ -1,0 +1,225 @@
+{
+  "elapsed_s": 550.0,
+  "models": {
+    "orb_conservative": "orb_v3_conservative_inf_omat",
+    "orb_direct": "orb_v3_direct_inf_omat"
+  },
+  "results": [
+    {
+      "id": "SiO2",
+      "cls": "covalent_oxide",
+      "m_exp": 20.0,
+      "orb_conservative": {
+        "fmax": 0.06937,
+        "eta_curl": 0.018711,
+        "frac_complex_eigs": 0.0444,
+        "max_imag_over_med": 0.00827,
+        "n_neg_H": 0,
+        "sk10_sk50": 0.29274,
+        "var_ln_H": 2.81418,
+        "lambda_dw_H05": 5.8869,
+        "mean_kappa": 28.687
+      },
+      "orb_direct": {
+        "fmax": 0.03555,
+        "eta_curl": 0.025738,
+        "frac_complex_eigs": 0.3111,
+        "max_imag_over_med": 0.01243,
+        "n_neg_H": 6,
+        "sk10_sk50": 0.31042,
+        "var_ln_H": 2.64478,
+        "lambda_dw_H05": 5.3484,
+        "mean_kappa": 29.0136
+      }
+    },
+    {
+      "id": "GeO2",
+      "cls": "covalent_oxide",
+      "m_exp": 20.0,
+      "orb_conservative": {
+        "fmax": 0.44828,
+        "eta_curl": 0.020607,
+        "frac_complex_eigs": 0.1185,
+        "max_imag_over_med": 0.01138,
+        "n_neg_H": 9,
+        "sk10_sk50": 0.29478,
+        "var_ln_H": 2.93772,
+        "lambda_dw_H05": 6.4977,
+        "mean_kappa": 19.3922
+      },
+      "orb_direct": {
+        "fmax": 0.20195,
+        "eta_curl": 0.032379,
+        "frac_complex_eigs": 0.4148,
+        "max_imag_over_med": 0.03979,
+        "n_neg_H": 12,
+        "sk10_sk50": 0.31342,
+        "var_ln_H": 2.76513,
+        "lambda_dw_H05": 6.0693,
+        "mean_kappa": 19.5937
+      }
+    },
+    {
+      "id": "BeF2",
+      "cls": "ionic_halide",
+      "m_exp": 24.0,
+      "orb_conservative": {
+        "fmax": 0.01783,
+        "eta_curl": 0.022369,
+        "frac_complex_eigs": 0.0889,
+        "max_imag_over_med": 0.00807,
+        "n_neg_H": 0,
+        "sk10_sk50": 0.28649,
+        "var_ln_H": 2.27301,
+        "lambda_dw_H05": 4.661,
+        "mean_kappa": 13.235
+      },
+      "orb_direct": {
+        "fmax": 0.01762,
+        "eta_curl": 0.036284,
+        "frac_complex_eigs": 0.3704,
+        "max_imag_over_med": 0.02321,
+        "n_neg_H": 5,
+        "sk10_sk50": 0.29861,
+        "var_ln_H": 2.38217,
+        "lambda_dw_H05": 4.4518,
+        "mean_kappa": 13.2471
+      }
+    },
+    {
+      "id": "GeSe2",
+      "cls": "chalcogenide",
+      "m_exp": 31.0,
+      "orb_conservative": {
+        "fmax": 0.67007,
+        "eta_curl": 0.0314,
+        "frac_complex_eigs": 0.3111,
+        "max_imag_over_med": 0.01507,
+        "n_neg_H": 6,
+        "sk10_sk50": 0.31701,
+        "var_ln_H": 2.42657,
+        "lambda_dw_H05": 4.8707,
+        "mean_kappa": 6.2382
+      },
+      "orb_direct": {
+        "fmax": 0.15787,
+        "eta_curl": 0.070397,
+        "frac_complex_eigs": 0.6444,
+        "max_imag_over_med": 0.09231,
+        "n_neg_H": 17,
+        "sk10_sk50": 0.35601,
+        "var_ln_H": 2.18149,
+        "lambda_dw_H05": 3.912,
+        "mean_kappa": 6.4786
+      }
+    },
+    {
+      "id": "Na2Si2O5",
+      "cls": "modified_oxide",
+      "m_exp": 45.0,
+      "orb_conservative": {
+        "fmax": 0.26219,
+        "eta_curl": 0.019228,
+        "frac_complex_eigs": 0.0889,
+        "max_imag_over_med": 0.00822,
+        "n_neg_H": 4,
+        "sk10_sk50": 0.33587,
+        "var_ln_H": 2.60492,
+        "lambda_dw_H05": 5.9091,
+        "mean_kappa": 20.5079
+      },
+      "orb_direct": {
+        "fmax": 1.11971,
+        "eta_curl": 0.026753,
+        "frac_complex_eigs": 0.3704,
+        "max_imag_over_med": 0.02883,
+        "n_neg_H": 7,
+        "sk10_sk50": 0.34918,
+        "var_ln_H": 2.51802,
+        "lambda_dw_H05": 5.5872,
+        "mean_kappa": 20.4535
+      }
+    },
+    {
+      "id": "Cu50Zr50",
+      "cls": "metallic",
+      "m_exp": 62.0,
+      "orb_conservative": {
+        "fmax": 0.01914,
+        "eta_curl": 0.028542,
+        "frac_complex_eigs": 0.2222,
+        "max_imag_over_med": 0.00794,
+        "n_neg_H": 1,
+        "sk10_sk50": 0.47251,
+        "var_ln_H": 1.01324,
+        "lambda_dw_H05": 1.7913,
+        "mean_kappa": 6.1599
+      },
+      "orb_direct": {
+        "fmax": 0.01719,
+        "eta_curl": 0.073087,
+        "frac_complex_eigs": 0.6222,
+        "max_imag_over_med": 0.03601,
+        "n_neg_H": 5,
+        "sk10_sk50": 0.45793,
+        "var_ln_H": 1.01997,
+        "lambda_dw_H05": 1.8642,
+        "mean_kappa": 5.5973
+      }
+    },
+    {
+      "id": "CaAl2O4",
+      "cls": "modified_oxide",
+      "m_exp": 73.0,
+      "orb_conservative": {
+        "fmax": 0.01892,
+        "eta_curl": 0.025123,
+        "frac_complex_eigs": 0.102,
+        "max_imag_over_med": 0.01023,
+        "n_neg_H": 0,
+        "sk10_sk50": 0.39349,
+        "var_ln_H": 1.53616,
+        "lambda_dw_H05": 2.8701,
+        "mean_kappa": 16.3836
+      },
+      "orb_direct": {
+        "fmax": 0.01895,
+        "eta_curl": 0.034991,
+        "frac_complex_eigs": 0.2993,
+        "max_imag_over_med": 0.01366,
+        "n_neg_H": 4,
+        "sk10_sk50": 0.39029,
+        "var_ln_H": 1.5778,
+        "lambda_dw_H05": 2.9306,
+        "mean_kappa": 16.6116
+      }
+    },
+    {
+      "id": "Ge2Sb2Te5",
+      "cls": "phase_change",
+      "m_exp": 90.0,
+      "orb_conservative": {
+        "fmax": 0.03002,
+        "eta_curl": 0.042408,
+        "frac_complex_eigs": 0.4,
+        "max_imag_over_med": 0.02025,
+        "n_neg_H": 4,
+        "sk10_sk50": 0.37808,
+        "var_ln_H": 1.65378,
+        "lambda_dw_H05": 2.8708,
+        "mean_kappa": 4.1991
+      },
+      "orb_direct": {
+        "fmax": 0.04142,
+        "eta_curl": 0.115673,
+        "frac_complex_eigs": 0.763,
+        "max_imag_over_med": 0.1273,
+        "n_neg_H": 16,
+        "sk10_sk50": 0.37936,
+        "var_ln_H": 1.57084,
+        "lambda_dw_H05": 2.7472,
+        "mean_kappa": 4.0643
+      }
+    }
+  ]
+}
