@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 05:30:26 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `12966aa76fd0ba9e7dc7a0bf0c31508a992deab4d8d75bc45f69fae500e9f779`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 05:30:19 UTC** (signed by DigiCert, serial `0x3A463E0E1A4A2B71C9A4C80AA15444C1`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 05:30 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981399 at 2026-12-24 05:59:36 UTC** (block hash `00000000000000000000f86b9b48905180063a81e8cdd04df0793c4750b5c969`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `12966aa76fd0ba9e7dc7a0bf0c31508a992deab4d8d75bc45f69fae500e9f779`) at **`2026-12-24 05:30:19 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `glass_fragility_static_audit_v2.pdf.tsr` certifies `glass_fragility_static_audit_v2.pdf` (SHA-256 `fa64a2379c82a8aab1bd860d0b01d62f5f389a8b2e9484ba62b3a4a0f11b589c`) at **`2026-12-24 05:30:19 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `12966aa76fd0ba9e7dc7a0bf0c31508a992deab4d8d75bc45f69fae500e9f779`) — **Pending Bitcoin confirmation — submitted 2026-12-24 05:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `glass_fragility_static_audit_v2.pdf.ots` certifies `glass_fragility_static_audit_v2.pdf` (SHA-256 `fa64a2379c82a8aab1bd860d0b01d62f5f389a8b2e9484ba62b3a4a0f11b589c`) — **Pending Bitcoin confirmation — submitted 2026-12-24 05:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `12966aa76fd0ba9e7dc7a0bf0c31508a992deab4d8d75bc45f69fae500e9f779`) — **Confirmed in Bitcoin block #981399 at `2026-12-24 05:59:36 UTC`** (block `00000000000000000000f86b9b48905180063a81e8cdd04df0793c4750b5c969`).
+- **OpenTimestamps (`.ots`):** `glass_fragility_static_audit_v2.pdf.ots` certifies `glass_fragility_static_audit_v2.pdf` (SHA-256 `fa64a2379c82a8aab1bd860d0b01d62f5f389a8b2e9484ba62b3a4a0f11b589c`) — **Confirmed in Bitcoin block #981399 at `2026-12-24 05:59:36 UTC`** (block `00000000000000000000f86b9b48905180063a81e8cdd04df0793c4750b5c969`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25586790
