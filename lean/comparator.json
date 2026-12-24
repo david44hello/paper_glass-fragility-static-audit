@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GlassSpectra",
+  "definition_names": [],
+  "theorem_names": [
+    "GlassSpectra.lemma_2_1_scale_invariance",
+    "GlassSpectra.lemma_2_1_gruneisen",
+    "GlassSpectra.lemma_2_1_anisotropic",
+    "GlassSpectra.lemma_2_1_soft_mode",
+    "GlassSpectra.lemma_2_1_trimming",
+    "GlassSpectra.lemma_2_2_width",
+    "GlassSpectra.lemma_2_2_two_point",
+    "GlassSpectra.lemma_2_2_shoving",
+    "GlassSpectra.lemma_2_2_born_huang",
+    "GlassSpectra.relaxed_response",
+    "GlassSpectra.lemma_2_2_nonaffine_sum",
+    "GlassSpectra.lemma_2_2_drift",
+    "GlassSpectra.lemma_2_2_drift_degenerate",
+    "GlassSpectra.lemma_2_4_isotropic",
+    "GlassSpectra.lemma_2_4_pair",
+    "GlassSpectra.lemma_2_4_volume",
+    "GlassSpectra.hessian_symm",
+    "GlassSpectra.pseudoinverse_penrose",
+    "GlassSpectra.stableMinimum_exists",
+    "GlassSpectra.pairModel_exists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

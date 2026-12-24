@@ -24,6 +24,8 @@ Across a uniform, replayable 47-material inorganic and metallic glass benchmark 
 - `paper/figures/fig1..fig4.pdf` — Publication vector figures.
 - `archive/` — Full offline replay archive (235 atomic structures and Hessian spectra, 14 `float64` tight minima, cross-uMLIP and finite-T datasets, upstream simulation scripts, and `SHA256SUMS`).
 
+- `lean/` — Lean 4 proofs of the three lemmas of Section 2.2 (Lemmas 2.1, 2.2 and 2.4). No result from the literature is assumed. The simulations, data and statistics of the paper are not formalized. Start with [lean/README.md](lean/README.md).
+
 ## Offline Verification (`167/167` Checks)
 
 ```bash
@@ -35,4 +37,4 @@ python3 scripts/generate_figures.py --test --out-dir /tmp/fig_check
 
 ## Rights
 
-Copyright © 2026 Dave Goel. All rights reserved.
+Copyright © 2026 Dave Goel. All rights reserved, except for the Lean formalization in `lean/`, which is licensed under the Apache License 2.0; see [LICENSE](LICENSE), [LICENSE-APACHE](LICENSE-APACHE) and [NOTICE](NOTICE).

@@ -1,5 +1,7 @@
 # Replay Archive — Zero-Temperature Atomic Structure and Vibrations Fail to Predict Glass Fragility Across Chemistries
 
+**Where the parts are.** This folder holds the data and this description. The programs, the list of Python packages, the checksum list and the first drawing of the figures are in the same folder of [version 1](https://github.com/david44hello/paper_glass-fragility-static-audit/tree/v1/archive). The commands below run there. In the figures of version 2 only labels have moved.
+
 ## Contents
 - `../paper/glass_fragility_static_audit_v1.tex`, `../paper/glass_fragility_static_audit_v1.pdf` — Public v1 preprint (24 pages).
 - `requirements.txt` — Minimal Python dependencies (`numpy>=1.24`, `scipy>=1.10`, plus `matplotlib>=3.7` for optional figure regeneration).

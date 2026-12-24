@@ -1,0 +1,20 @@
+# Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+name = "glass_spectra"
+version = "0.1.0"
+defaultTargets = ["GlassSpectra"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "GlassSpectra"
+
+[[lean_lib]]
+name = "Challenge"
