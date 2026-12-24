@@ -6,7 +6,7 @@ authors:
   - family-names: "Goel"
     given-names: "Dave"
     orcid: "https://orcid.org/0009-0008-7568-1943"
-version: "v1"
-date-released: "2026-12-20"
+version: "v2"
+date-released: 2026-12-24
 doi: "10.5281/zenodo.25434562"
 repository-code: "https://github.com/david44hello/paper_glass-fragility-static-audit"

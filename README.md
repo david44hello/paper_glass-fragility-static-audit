@@ -1,40 +1,35 @@
 # Zero-Temperature Atomic Structure and Vibrations Fail to Predict Glass Fragility Across Chemistries
 
-**Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (December 20, 2026 UTC)  
-**Zenodo `v1` DOI:** [10.5281/zenodo.25434563](https://doi.org/10.5281/zenodo.25434563)  
-**Latest version DOI:** [10.5281/zenodo.25434562](https://doi.org/10.5281/zenodo.25434562)  
-**Rights:** All rights reserved.
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v2` (2026-12-24)  
+**Permanent record:** https://mathpreprints.org/AFUGB.OLTSG  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25586790  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25434562
 
-## Summary
+## Abstract
 
-This repository hosts the `v1` preprint, LaTeX source, vector figures, and complete 167-check offline replay archive for *Zero-Temperature Atomic Structure and Vibrations Fail to Predict Glass Fragility Across Chemistries*.
+We test whether zero-temperature local atomic structure and finite-tolerance Hessian-spectral descriptors establish a cross-chemistry predictor of glass fragility across a uniform, replayable 47-material inorganic and metallic glass benchmark spanning 6 bonding classes (235 archived MACE-MP-0 structures and spectra plus 14 tightly converged float64 minima; offline replay, figure, and generation scripts are archived). They do not. In a retrospective slope-only leave-one-bonding-class-out (LOBCO) audit of m = 16 + A*X, the spectral-geometric descriptor Psi = R_lambda^(H) * sigma_theta^local / Z_bond (with no composition-specific band truncation) exhibits near-zero within-class correlation (r_within = +0.010) and is outperformed by a bonding-class descriptor-median reference model (r(log m) = +0.728, MRE = 16.3% vs. material-level Psi: r = +0.607, MRE = 17.4%, MeanRE = 24.7%). Under descriptive six-class cluster resampling (B = 5,000), every comparison crosses zero -- including the spectral gain over pure geometry sigma_theta^local / Z_bond, all-47 gaps over matched one-parameter K/G and Poisson ratio nu, and error reduction below the 25.0% constant-median baseline. Moreover, Psi is sensitive to the covalent neighbor cutoff (16.5%-24.5% MRE), exhibits opposite endpoint biases on covalent oxides (+57.1%) and metavalent phase-change alloys (-30.4%), and degrades under source-traced alternative fragility labels (r dropping from +0.369 to +0.223 on 25 rows, and +0.663 to +0.483 excluding 1D Se). In contrast, numerical-convergence and cross-potential audits isolate predictive failure from force-field noise: float64 re-minimization on 14 spanning glasses (f_max <= 8.0e-5 eV/A, n_neg = 0) preserves Psi rank order (Spearman rho = +0.996, Pearson r = +0.993) and shifts held-out MRE only from 29.6% to 30.7%, while dimensionless spectral ratios agree across MatterSim-v1 (r = +0.991), Orb-v3-Cons (r = +0.969), and CHGNet (r = +0.879; full Psi r = +0.976) despite up to +81% raw stiffness drift and 39.3% median complex Jacobian modes in direct-force Orb-v3. Companion audits cover 6 organic molecular liquids, an exploratory metallic Voronoi correlate (r = -0.821, p_Bonf,6 = 3.5e-3), 14 classical controls, and finite-temperature dynamic propensity (14 melts, p_Holm = 0.168-0.625).
 
-Across a uniform, replayable 47-material inorganic and metallic glass benchmark spanning 6 bonding classes (235 archived `MACE-MP-0` structures and Hessian spectra plus 14 tightly converged `float64` numerical minima), zero-temperature local structural and Hessian-spectral descriptors do **not** establish a cross-chemistry predictor of glass fragility:
+## Lean 4 Verification
 
-- Material-level `Ψ ≡ R_λ^(H) · σ̄_θ^(local) / Z_bond` carries near-zero within-class correlation (`r_within = +0.010`) and is outperformed by a bonding-class descriptor-median reference model (`r(log m) = +0.728`, MRE = 16.3% vs. +0.607, 17.4%).
-- Under descriptive six-class cluster resampling (B = 5,000), every comparison crosses zero (including the spectral increment over pure geometry, all-47 gaps over matched one-parameter K/G and ν, and error reduction below the 25.0% constant-median baseline).
-- Ψ exhibits cutoff sensitivity (16.5%–24.5% MRE), opposite endpoint biases on covalent oxides (+57.1%) and metavalent phase-change alloys (−30.4%), and degradation under source-traced alternative fragility labels.
-- Numerical-convergence (`float64` re-minimization on 14 spanning glasses: ρ = +0.996, r = +0.993) and cross-potential (`MatterSim-v1`, `Orb-v3-Cons`, `CHGNet v0.3.0`) audits isolate this predictive failure from force-field drift (which reaches +81% in raw affine shear stiffness `G_aff`) and direct-force Jacobian curl (`Orb-v3-Direct`: 39.3% median complex modes).
+Lean 4 source: https://github.com/david44hello/paper_glass-fragility-static-audit/tree/main/lean (checked with lake comparator and nanoda 0.4.32). All three lemmas of this paper (Lemmas 2.1, 2.2 and 2.4) are proved unconditionally using only Lean's three standard axioms. The 20 checked statements are the parts of these lemmas (15), the formula of Maloney and Lemaître for the relaxed elastic constants C_βγβγ along a given relaxed path, two facts on the definitions, and two examples. The part of Lemma 2.4 on pair potentials is proved for a finite range, and Eq. (13) for a given smooth family of minima. Not formalized: the side remarks inside these lemmas (numerical floor, geometric factors, m0 ≈ 16, reference pressure, embedded-atom potentials, loss of Cauchy symmetry), the inequality and the limit after Eq. (5), Eq. (6), the simulations, the data and the statistics.
 
-## Repository Layout
+Theorem numbers as in version 2 of the paper.
 
-- `paper/glass_fragility_static_audit_v1.pdf` — Frozen `v1` preprint (24 pages; MD5 `d496c3a4eb4fd0f5ee8c51cd60f3ee6d`).
-- `paper/glass_fragility_static_audit_v1.tex` — Public LaTeX source for the `v1` preprint (MD5 `d7fedfdce18840ae8cf51fbde172ca94`).
-- `paper/figures/fig1..fig4.pdf` — Publication vector figures.
-- `archive/` — Full offline replay archive (235 atomic structures and Hessian spectra, 14 `float64` tight minima, cross-uMLIP and finite-T datasets, upstream simulation scripts, and `SHA256SUMS`).
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_glass-fragility-static-audit/
 
-- `lean/` — Lean 4 proofs of the three lemmas of Section 2.2 (Lemmas 2.1, 2.2 and 2.4). No result from the literature is assumed. The simulations, data and statistics of the paper are not formalized. Start with [lean/README.md](lean/README.md).
+## Contents
 
-## Offline Verification (`167/167` Checks)
+- `paper/glass_fragility_static_audit_v2.pdf`: the paper (v2, 24 pages).
+- `paper/glass_fragility_static_audit_v2.tex`: its LaTeX source.
+- `paper/figures/fig1_fragility_scaling_audit.pdf, paper/figures/fig2_packing_gruneisen_projection.pdf, paper/figures/fig3_umlip_invariance_and_classical.pdf, paper/figures/fig4_finiteT_dynamics_and_propensity.pdf`: the figures.
+- `lean/`: the Lean 4 formalization.
+- `archive/`: the data of the replay archive and its description. The programs and the first drawing of the figures stay at the tag [`v1`](https://github.com/david44hello/paper_glass-fragility-static-audit/tree/v1/archive).
+- `SHA256SUMS`: checksums of the files.
 
-```bash
-cd archive
-sha256sum -c SHA256SUMS
-python3 -O scripts/replay_all_tables_and_stats.py --test
-python3 scripts/generate_figures.py --test --out-dir /tmp/fig_check
-```
+Earlier versions remain available at their tags.
 
-## Rights
+## License
 
-Copyright © 2026 Dave Goel. All rights reserved, except for the Lean formalization in `lean/`, which is licensed under the Apache License 2.0; see [LICENSE](LICENSE), [LICENSE-APACHE](LICENSE-APACHE) and [NOTICE](NOTICE).
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. Apache License, Version 2.0.
