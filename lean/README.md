@@ -16,7 +16,7 @@ Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_glass-fr
 
 The paper's link is on the [front page of this repository](https://github.com/david44hello/paper_glass-fragility-static-audit).
 
-This folder proves Lemmas 2.1, 2.2 and 2.4 of the paper in Lean 4. The Hessian, the affine elastic constants and the non-affine force are second derivatives of an energy that depends on the atoms and on the deformation of the cell. The descriptors are functions of the ordered eigenvalues of this Hessian and, for the local compliance, of its eigenvectors.
+This folder proves Lemmas 2.1, 2.2 and 2.4 of the paper in Lean 4, subject to the following scope limits: Lemma 2.1 covers the fixed-branch median estimator using fixed-vector curvatures or ordered eigenvalues (not arbitrary finite-strain estimators), with orthonormal modes for the compliance calculation; the pair-potential result in Lemma 2.4 covers finite sums over nonzero bonds with each potential twice continuously differentiable at its bond length. The Hessian, the affine elastic constants and the non-affine force are second derivatives of an energy that depends on the atoms and on the deformation of the cell. The descriptors are functions of the ordered eigenvalues of this Hessian and, for the local compliance, of its eigenvectors.
 
 No result of other authors is assumed. The derivative of eigenvalue sums with degenerate levels, the bounds of Kantorovich and Popoviciu, and the formula of Maloney and Lemaître for the elastic response of relaxed atoms are proved here.
 
