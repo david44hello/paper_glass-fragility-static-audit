@@ -5,6 +5,8 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
 \usepackage{multirow}
 \usepackage{xcolor}
 \usepackage{microtype}
@@ -19,7 +21,7 @@
 \emergencystretch=1.5em
 
 \hypersetup{
-  pdftitle={Zero-Temperature Atomic Structure and Vibrations Fail to Predict Glass Fragility Across Chemistries},
+  pdftitle={Tested Zero-Temperature Structural and Vibrational Descriptors Sort Glasses by Bonding Class, Not Within-Class Fragility},
   pdfauthor={Dave Goel}
 }
 
@@ -33,7 +35,7 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
-\title[Zero-Temperature Structure and Vibrations Fail to Predict Glass Fragility]{Zero-Temperature Atomic Structure and Vibrations Fail to Predict Glass Fragility Across Chemistries}
+\title[Tested Zero-Temperature Descriptors Sort Glasses by Bonding Class]{Tested Zero-Temperature Structural and Vibrational Descriptors Sort Glasses by Bonding Class, Not Within-Class Fragility}
 \author{Dave Goel}
 \subjclass[2020]{Primary 82D30; Secondary 82C26, 82B26, 82-08}
 \keywords{glass fragility, amorphous solids, vibrational spectra, universal machine-learning interatomic potentials, negative result, cross-chemistry benchmark}
@@ -49,12 +51,13 @@
 \vspace{0.4\baselineskip}
 
 \begin{abstract}
-We test whether zero-temperature local atomic structure and finite-tolerance Hessian-spectral descriptors establish a cross-chemistry predictor of glass fragility across a uniform, replayable $47$-material inorganic and metallic glass benchmark spanning $K_{\mathrm{cls}} = 6$ bonding classes ($235$ archived \texttt{MACE-MP-0} structures and spectra plus $14$ tightly converged \texttt{float64} minima; offline replay, figure, and generation scripts are archived). \textbf{They do not.} In a retrospective slope-only leave-one-bonding-class-out (LOBCO) audit of $m = 16 + AX$, the spectral-geometric descriptor $\Psi \equiv R_\lambda^{(H)}\bar{\sigma}_\theta^{\mathrm{local}}/Z_{\mathrm{bond}}$ (with no composition-specific band truncation) exhibits near-zero within-class correlation ($r_{\mathrm{within}} = +0.010$) and is outperformed by a bonding-class descriptor-median reference model ($r(\log m) = +0.728$, $\mathrm{MRE} = 16.3\%$ vs.\ material-level $\Psi$: $r = +0.607$, $\mathrm{MRE} = 17.4\%$, $\mathrm{MeanRE} = 24.7\%$). Under descriptive six-class cluster resampling ($B = 5{,}000$), every comparison crosses zero---including the spectral gain over pure geometry $\bar{\sigma}_\theta^{\mathrm{local}}/Z_{\mathrm{bond}}$, all-$47$ gaps over matched one-parameter $K/G$ and $\nu$, and error reduction below the $25.0\%$ constant-median baseline. Moreover, $\Psi$ is sensitive to the covalent neighbor cutoff ($16.5\%$--$24.5\%$ MRE), exhibits opposite endpoint biases on covalent oxides ($+57.1\%$) and metavalent phase-change alloys ($-30.4\%$), and degrades under source-traced alternative fragility labels ($r$ dropping from $+0.369$ to $+0.223$ on $25$ rows, and $+0.663$ to $+0.483$ excluding $1\mathrm{D}$ $\mathrm{Se}$). In contrast, numerical-convergence and cross-potential audits isolate predictive failure from force-field noise: \texttt{float64} re-minimization on $14$ spanning glasses ($f_{\max} \le 8.0\times 10^{-5}\,\mathrm{eV/\text{\AA}}$, $n_{\mathrm{neg}} = 0$) preserves $\Psi$ rank order ($\rho = +0.996$, $r = +0.993$) and shifts held-out $\mathrm{MRE}$ only from $29.6\%$ to $30.7\%$, while dimensionless spectral ratios agree across \texttt{MatterSim-v1} ($r = +0.991$), \texttt{Orb-v3-Cons} ($r = +0.969$), and \texttt{CHGNet} ($r = +0.879$; full $\Psi$ $r = +0.976$) despite up to $+81\%$ raw stiffness drift and $39.3\%$ median complex Jacobian modes in direct-force \texttt{Orb-v3}. Companion audits cover $6$ organic molecular liquids, an exploratory metallic Voronoi correlate ($r = -0.821$, $p_{\mathrm{Bonf},6} = 3.5\times 10^{-3}$), $14$ classical controls, and finite-temperature dynamic propensity ($14$ melts, $p_{\mathrm{Holm}} = 0.168$--$0.625$).\footnotemark[2]
+We test whether zero-temperature local atomic structure and finite-tolerance Hessian-spectral descriptors establish a cross-chemistry predictor of glass fragility across a uniform, replayable $47$-material inorganic and metallic glass benchmark spanning $K_{\mathrm{cls}} = 6$ bonding classes ($235$ archived \texttt{MACE-MP-0} structures and spectra plus $14$ tightly converged \texttt{float64} minima; offline replay, figure, and generation scripts are archived). \textbf{They do not.} In a retrospective slope-only leave-one-bonding-class-out (LOBCO) audit of $m = 16 + AX$, the spectral-geometric descriptor $\Psi \equiv R_\lambda^{(H)}\bar{\sigma}_\theta^{\mathrm{local}}/Z_{\mathrm{bond}}$ (with no composition-specific band truncation) exhibits near-zero within-class correlation ($r_{\mathrm{within}} = +0.010$) and is outperformed by a bonding-class descriptor-median reference model ($r(\log m) = +0.728$, $\mathrm{MRE} = 16.3\%$ vs.\ material-level $\Psi$: $r = +0.607$, $\mathrm{MRE} = 17.4\%$, $\mathrm{MeanRE} = 24.7\%$). Under descriptive six-class cluster resampling ($B = 5{,}000$), every comparison crosses zero---including the spectral gain over pure geometry $\bar{\sigma}_\theta^{\mathrm{local}}/Z_{\mathrm{bond}}$, all-$47$ gaps over matched one-parameter $K/G$ and $\nu$, and error reduction below the $25.0\%$ constant-median baseline. Moreover, $\Psi$ is sensitive to the covalent neighbor cutoff ($16.5\%$--$24.5\%$ MRE), exhibits opposite endpoint biases on covalent oxides ($+57.1\%$) and metavalent phase-change alloys ($-30.4\%$), and degrades under source-traced alternative fragility labels ($r$ dropping from $+0.369$ to $+0.223$ on $25$ rows, and $+0.663$ to $+0.483$ excluding $1\mathrm{D}$ $\mathrm{Se}$). In contrast, targeted convergence and cross-protocol audits show that these descriptor values are largely stable across tested tolerances and potentials (though $33/47$ benchmark glasses remain uncertified at tight \texttt{float64} tolerances and the uMLIP comparisons use differing box sizes and quench schedules): \texttt{float64} re-minimization on $14$ spanning glasses ($f_{\max} \le 8.0\times 10^{-5}\,\mathrm{eV/\text{\AA}}$, $n_{\mathrm{neg}} = 0$) preserves $\Psi$ rank order ($\rho = +0.996$, $r = +0.993$) and shifts held-out $\mathrm{MRE}$ only from $29.6\%$ to $30.7\%$, while dimensionless spectral ratios agree across \texttt{MatterSim-v1} ($r = +0.991$), \texttt{Orb-v3-Cons} ($r = +0.969$), and \texttt{CHGNet} ($r = +0.879$; full $\Psi$ $r = +0.976$) despite up to $+81\%$ raw stiffness drift and $39.3\%$ median complex Jacobian modes in direct-force \texttt{Orb-v3}. Companion audits cover $6$ organic molecular liquids, an exploratory metallic Voronoi correlate ($r = -0.821$, $p_{\mathrm{Bonf},6} = 3.5\times 10^{-3}$), $14$ classical controls, and finite-temperature dynamic propensity ($14$ melts, $p_{\mathrm{Holm}} = 0.168$--$0.625$).\footnotemark[2]
 \end{abstract}
 \footnotetext[1]{\raggedright Public chronology (UTC; \href{https://mathpreprints.org/AFUGB.OLTSG}{mathpreprints.org/AFUGB.OLTSG} and \href{https://github.com/david44hello/paper_glass-fragility-static-audit/tree/main/timestamps}{timestamp proofs}):
 \begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
 \item \textbf{2026-12-20, 01:25 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25434563}{doi:10.5281/zenodo.25434563} (latest \href{https://doi.org/10.5281/zenodo.25434562}{25434562}) \textperiodcentered{} \href{https://github.com/david44hello/paper_glass-fragility-static-audit/tree/v1}{GitHub v1}
 \item \textbf{2026-12-24, 05:30 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25586790}{doi:10.5281/zenodo.25586790} \textperiodcentered{} \href{https://github.com/david44hello/paper_glass-fragility-static-audit/tree/v2}{GitHub v2}
+\item \textbf{2026-12-26, 00:35 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25643344}{doi:10.5281/zenodo.25643344} \textperiodcentered{} \href{https://github.com/david44hello/paper_glass-fragility-static-audit/tree/v3}{GitHub v3}
 \end{itemize}}
 \footnotetext[2]{\raggedright \mathchardef\UrlBigBreakPenalty=10000 Lean~4 source: \url{https://github.com/david44hello/paper_glass-fragility-static-audit/tree/main/lean}}
 \setcounter{footnote}{2}
@@ -249,11 +252,12 @@ Because the effective sample size for cross-class transfer is only \textbf{six b
   \centering
   \caption{\textbf{Primary uniform-raw all-$47$ retrospective slope-only LOBCO (no exclusions, no additional composition-specific band truncation; common positive-spectrum floor still applies), held-out-class descriptor-median reference model (requiring an unlabeled target-class descriptor panel), cutoff selection \& six-class $\Delta\mathrm{MRE}_{\mathrm{const}}$, Weber et al.\ PCM \& open-access locator-traced fragility-label sensitivities, post-hoc $n = 46$ per-class breakdown, estimator sensitivity, factor breakdown, matched one-parameter and two-parameter baselines (exact isotropic $\nu$), and molecular cutoff sensitivity.} Here $\mathrm{MRE} \equiv \mathrm{median}_i(|\hat{m}_i - m_i|/m_i)$ is the \textbf{median absolute relative error} (reported alongside mean absolute relative error $\mathrm{MeanRE} \equiv \frac{1}{n}\sum_i |\hat{m}_i - m_i|/m_i$). Note that the six per-class rows display the post-hoc $n=46$ (excl.\ $1\mathrm{D}$ $\mathrm{Se}$) breakdown while the bold headline summarizes all $47$ materials. Atomic rows are regenerated from archived coordinates/spectra and selected shared fields are checked cross-file on all $53/53$ rows ($47$ atomic + $6$ molecular) against the CSV ledger (\texttt{replay\_all\_tables\_and\_stats.py --test}, $167$ fail-closed self-consistency checks). Signed biases are $(\mathrm{pred.\ med.} - \mathrm{exp.\ med.})/\mathrm{exp.\ med.}$ (distinct from median absolute row error, e.g.\ $55.4\%$ on covalent oxides and $30.1\%$ on PCMs across all $47$).}
   \label{tab:lobco}
-  \small
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{@{}lrrrrr@{}}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \renewcommand{\arraystretch}{1.1}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xrrrrr@{}}
     \toprule
-    Held-out bonding class ($n$ in uniform-raw $46$-set) & Exp.\ med.\ $m$ & Geom.\ pred.\ (Bias \%) & OLS pred.\ (Bias \%) & Power pred.\ & Within-class $\rho$ \\
+    Held-out bonding class ($n$ in uniform-raw $46$-set) & \begin{tabular}[b]{@{}r@{}}Exp.\\med.\ $m$\end{tabular} & \begin{tabular}[b]{@{}r@{}}Geom.\ pred.\\(Bias \%)\end{tabular} & \begin{tabular}[b]{@{}r@{}}OLS pred.\\(Bias \%)\end{tabular} & \begin{tabular}[b]{@{}r@{}}Power\\pred.\end{tabular} & \begin{tabular}[b]{@{}r@{}}Within-\\class $\rho$\end{tabular} \\
     \midrule
     Covalent oxides ($5$) & $20.0$ & $30.6$ ($+53.0$) & $32.3$ ($+61.4$) & $30.6$ & $-0.447$ \\
     Ionic halides \& nitrate ($3$, raw $\mathrm{CKN}$) & $30.0$ & $34.2$ ($+14.0$) & $37.6$ ($+25.3$) & $33.0$ & $+1.000$ \\
@@ -262,27 +266,40 @@ Because the effective sample size for cross-class transfer is only \textbf{six b
     Modified oxides ($16$) & $54.5$ & $49.5$ ($-9.2$) & $59.3$ ($+8.7$) & $50.7$ & $+0.229$ \\
     Phase-change alloys ($4$, metavalent) & $97.5$ & $65.1$ ($-33.2$) & $70.7$ ($-27.5$) & $64.0$ & $-0.800$ \\
     \midrule
-    \textbf{Primary All-$47$ Uniform Raw ($c_{\mathrm{cut}}=1.28$)} & \multicolumn{5}{r}{\textbf{Geom.: $r=+0.607$, MRE $=17.4\%$, MeanRE $=24.7\%$ (const.\ $25.0/40.6\%$) | Class-med.\ ref.\ (unlab.\ panel): $+0.728$ ($16.3\%$)}} \\
-    All-$47$ Cutoff Sweep, Fold Selection \& $\Delta\mathrm{MRE}_{\mathrm{const}}$ & \multicolumn{5}{r}{$\Psi$ MRE: $24.5/16.5/17.4/21.3\%$ (train-fold $18.4\%$, inner-LOBCO $17.6\%$) | 6-cls $\Delta\mathrm{MRE}_{\mathrm{const}}$: $\Psi$ $[-1.3,+49.9]$, $\bar{\sigma}_\theta/Z$ $[-6.5,+51.0]$, ccut $[-2.8,+49.2]$ pp} \\
-    Locator-Traced Fragility Labels ($n=11$ / $n=10$ excl.\ Se) & \multicolumn{5}{r}{$n=11$: $\Psi$ $r=+0.277$ (MRE $39.6\%$), $\bar{\sigma}_\theta/Z$ $30.8\%$ (const.\ $47.8\%$) | $n=10$: $\Psi$ $+0.628$ ($30.7\%$), $\bar{\sigma}_\theta/Z$ $+0.601$ ($30.3\%$, const.\ $50.8\%$)} \\
-    Source-Traced Alt.-Label Sens.\ (\texttt{OA-25}: orig.\ $\to$ sub.) & \multicolumn{5}{r}{Orig.\ ($25$): $\Psi$ $r=+0.369$ ($24.3\%$, $r_{\mathrm{within}}=-0.534$, const.\ $23.3\%$) | Sub.\ ($25$): $+0.223$ ($30.6\%$, $r_{\mathrm{within}}=-0.401$, const.\ $39.1\%$)} \\
-    Source-Traced Alt.-Label Sens.\ (\texttt{OA-24} excl.\ Se: orig.\ $\to$ sub.) & \multicolumn{5}{r}{Orig.\ ($24$): $\Psi$ $+0.663$ ($18.2\%$, const.\ $17.5\%$) | Sub.\ ($24$): $+0.483$ (MRE $31.1\%$ / MeanRE $33.6\%$, const.\ $31.6\% / 42.5\%$)} \\
-    Weber et al.~\cite{Weber2018} PCM Label Sens.\ ($47$ / $46$) & \multicolumn{5}{r}{$\mathrm{Ge}_{15}\mathrm{Te}_{85}\!=\!50, \mathrm{GeTe}\!=\!76$: all-$47$ $r=+0.570$ ($16.7\%$), PCM bias $-18.2\%$ | $n=46$: $+0.715$, PCM bias $-21.6\%$} \\
-    Post-hoc Excl.\ $1\mathrm{D}$ $\mathrm{Se}$ ($n=46$, raw $\mathrm{CKN}$) & \multicolumn{5}{r}{Geom.: $r=+0.747, \rho=+0.747$, MRE $=17.5\%$ (const.\ OOF $28.0\%$; class-med.\ comp.: $+0.782, 17.5\%$) | OLS: $+0.730, 23.7\%$} \\
-    Secondary Band-Trunc.\ Sens.\ ($\mathrm{CKN}_{298}/\mathrm{Se}_{353}$) & \multicolumn{5}{r}{All-$47$: Geom.\ $r=+0.635, \rho=+0.687$ ($17.5\%$); $n=46$ (excl.\ $\mathrm{Se}$): $r=+0.767, \rho=+0.758$ ($18.1\%$)} \\
-    \textbf{Tightly Converged \texttt{float64} Minima ($n=14$, raw)} & \multicolumn{5}{r}{\textbf{$f_{\max}\le 8\!\times\!10^{-5}, n_{\mathrm{neg}}=0$: $\Psi$ $r=+0.993, \rho=+0.996$; LOBCO $r=+0.706$, MRE $30.7\%$ (fp32 $29.6\%$; const.\ OOF $49.5\%$)}} \\
-    Uncalibrated Class-Level Diag.\ ($47$ / $46$, $K=6$) & \multicolumn{5}{r}{Held-out 6-cls resamp.: $[0.105,0.775]$ / $[0.366,0.794]$; $\Delta r(\Psi-\bar{\sigma}_\theta/Z)$: $[-0.119,+0.699]$ / $[-0.076,+0.801]$; $6!$ diag.\ (incl.\ id.): $3/720$ / $4/720$} \\
-    Thresholded fp32 Subsets ($n=15$ raw $n_{\mathrm{neg}}=0$ / $n=10$) & \multicolumn{5}{r}{$n=15$ (5 non-PCM cls): $r=+0.762, \rho=+0.654$ ($13.5\%$); $n=10$ ($f_{\max}\le 0.05$): $r=+0.811, \rho=+0.480$ ($19.4\%$)} \\
-    Factor Breakdown ($n=47$ / $46$ geom.; $46$ pow.\ base $+0.734$) & \multicolumn{5}{r}{Geom.\ $\bar{\sigma}_\theta/Z$: $+0.495$ ($18.8\%$) / $+0.633$ ($19.3\%$); $R_\lambda^{(H)}$: $+0.105$ / $+0.077$; Pow.\ drop $R_\lambda/Z^{-1}/\bar{\sigma}_\theta$: $+0.594/+0.360/+0.028$} \\
-    Baselines ($n=47$: 2-param lin./log-log | \textbf{1-param geom.}) & \multicolumn{5}{r}{$K/G$: $+0.039/+0.135$ ($53.0/46.1\%$) | \textbf{$+0.236$ ($38.3\%$)}; $\nu$: $+0.084/+0.239$ ($45.8/40.7\%$) | \textbf{$+0.244$ ($32.9\%$)}; $\rho$: $+0.021/+0.057$ ($51.8/44.4\%$) | \textbf{$+0.208$ ($45.0\%$)}} \\
-    6-Class $\Delta r(\Psi - \text{1-param base})$ ($47$ / $46$) & \multicolumn{5}{r}{vs.\ $K/G$: $[-0.349,+1.083]$ / $[-0.131,+1.239]$; vs.\ $\nu$: $[-0.229,+1.196]$ / $[+0.089,+1.381]$; vs.\ $\rho$: $[-0.242,+1.014]$ / $[-0.016,+1.136]$} \\
-    \midrule
-    \multicolumn{6}{l}{\emph{Separate Organic Molecular Sensitivity ($n=6$, \texttt{MACE-OFF23}, evaluated with raw $46$-atomic fits $A_{\mathrm{geom}}=1586.5$, $A_{\mathrm{OLS}}=1881.8$, power $A=2197.9, \beta=1.081$):}} \\
+    \multicolumn{6}{@{}p{\textwidth}@{}}{\emph{Separate Organic Molecular Sensitivity ($n=6$, \texttt{MACE-OFF23}, evaluated with raw $46$-atomic fits $A_{\mathrm{geom}}=1586.5$, $A_{\mathrm{OLS}}=1881.8$, power $A=2197.9, \beta=1.081$):}} \\
     Molecular COM ($1.35\,r_{\mathrm{NN}}$ cutoff, $Z=5.1$--$6.7$) & $89.5$ & $84.3$ ($-5.8$) & $97.0$ ($+8.4$) & $89.3$ & $+0.314$ \\
     Molecular COM (denominator subst.\ $Z_{\mathrm{COM}}=12$) & $89.5$ & \textbf{$46.0$ ($-48.6$)} & \textbf{$51.5$ ($-42.5$)} & \textbf{$46.1$} & --- \\
     \bottomrule
-  \end{tabular}%
-  }
+  \end{tabularx}
+\end{table}
+
+\begin{table}[t]
+  \ContinuedFloat
+  \centering
+  \caption{(continued) Primary all-$47$ headline, cutoff sweep, source-traced fragility-label sensitivities, tightly converged \texttt{float64} minima, class-level diagnostics, factor breakdown, and matched baselines.}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.35\textwidth}>{\raggedright\arraybackslash}X@{}}
+    \toprule
+    Audit / sensitivity summary & Result \\
+    \midrule
+    \textbf{Primary All-$47$ Uniform Raw ($c_{\mathrm{cut}}=1.28$)} & \textbf{Geom.: $r=+0.607$, MRE $=17.4\%$, MeanRE $=24.7\%$ (const.\ $25.0/40.6\%$) | Class-med.\ ref.\ (unlab.\ panel): $+0.728$ ($16.3\%$)} \\
+    All-$47$ Cutoff Sweep, Fold Selection \& $\Delta\mathrm{MRE}_{\mathrm{const}}$ & $\Psi$ MRE: $24.5/16.5/17.4/21.3\%$ (train-fold $18.4\%$, inner-LOBCO $17.6\%$) | 6-cls $\Delta\mathrm{MRE}_{\mathrm{const}}$: $\Psi$ $[-1.3,+49.9]$, $\bar{\sigma}_\theta/Z$ $[-6.5,+51.0]$, ccut $[-2.8,+49.2]$ pp \\
+    Locator-Traced Fragility Labels ($n=11$ / $n=10$ excl.\ Se) & $n=11$: $\Psi$ $r=+0.277$ (MRE $39.6\%$), $\bar{\sigma}_\theta/Z$ $30.8\%$ (const.\ $47.8\%$) | $n=10$: $\Psi$ $+0.628$ ($30.7\%$), $\bar{\sigma}_\theta/Z$ $+0.601$ ($30.3\%$, const.\ $50.8\%$) \\
+    Source-Traced Alt.-Label Sens.\ (\texttt{OA-25}: orig.\ $\to$ sub.) & Orig.\ ($25$): $\Psi$ $r=+0.369$ ($24.3\%$, $r_{\mathrm{within}}=-0.534$, const.\ $23.3\%$) | Sub.\ ($25$): $+0.223$ ($30.6\%$, $r_{\mathrm{within}}=-0.401$, const.\ $39.1\%$) \\
+    Source-Traced Alt.-Label Sens.\ (\texttt{OA-24} excl.\ Se: orig.\ $\to$ sub.) & Orig.\ ($24$): $\Psi$ $+0.663$ ($18.2\%$, const.\ $17.5\%$) | Sub.\ ($24$): $+0.483$ (MRE $31.1\%$ / MeanRE $33.6\%$, const.\ $31.6\% / 42.5\%$) \\
+    Weber et al.~\cite{Weber2018} PCM Label Sens.\ ($47$ / $46$) & $\mathrm{Ge}_{15}\mathrm{Te}_{85}\!=\!50, \mathrm{GeTe}\!=\!76$: all-$47$ $r=+0.570$ ($16.7\%$), PCM bias $-18.2\%$ | $n=46$: $+0.715$, PCM bias $-21.6\%$ \\
+    Post-hoc Excl.\ $1\mathrm{D}$ $\mathrm{Se}$ ($n=46$, raw $\mathrm{CKN}$) & Geom.: $r=+0.747, \rho=+0.747$, MRE $=17.5\%$ (const.\ OOF $28.0\%$; class-med.\ comp.: $+0.782, 17.5\%$) | OLS: $+0.730, 23.7\%$ \\
+    Secondary Band-Trunc.\ Sens.\ ($\mathrm{CKN}_{298}/\mathrm{Se}_{353}$) & All-$47$: Geom.\ $r=+0.635, \rho=+0.687$ ($17.5\%$); $n=46$ (excl.\ $\mathrm{Se}$): $r=+0.767, \rho=+0.758$ ($18.1\%$) \\
+    \textbf{Tightly Converged \texttt{float64} Minima ($n=14$, raw)} & \textbf{$f_{\max}\le 8\!\times\!10^{-5}, n_{\mathrm{neg}}=0$: $\Psi$ $r=+0.993, \rho=+0.996$; LOBCO $r=+0.706$, MRE $30.7\%$ (fp32 $29.6\%$; const.\ OOF $49.5\%$)} \\
+    Uncalibrated Class-Level Diag.\ ($47$ / $46$, $K=6$) & Held-out 6-cls resamp.: $[0.105,0.775]$ / $[0.366,0.794]$; $\Delta r(\Psi-\bar{\sigma}_\theta/Z)$: $[-0.119,+0.699]$ / $[-0.076,+0.801]$; $6!$ diag.\ (incl.\ id.): $3/720$ / $4/720$ \\
+    Thresholded fp32 Subsets ($n=15$ raw $n_{\mathrm{neg}}=0$ / $n=10$) & $n=15$ (5 non-PCM cls): $r=+0.762, \rho=+0.654$ ($13.5\%$); $n=10$ ($f_{\max}\le 0.05$): $r=+0.811, \rho=+0.480$ ($19.4\%$) \\
+    Factor Breakdown ($n=47$ / $46$ geom.; $46$ pow.\ base $+0.734$) & Geom.\ $\bar{\sigma}_\theta/Z$: $+0.495$ ($18.8\%$) / $+0.633$ ($19.3\%$); $R_\lambda^{(H)}$: $+0.105$ / $+0.077$; Pow.\ drop $R_\lambda/Z^{-1}/\bar{\sigma}_\theta$: $+0.594/+0.360/+0.028$ \\
+    Baselines ($n=47$: 2-param lin./log-log | \textbf{1-param geom.}) & $K/G$: $+0.039/+0.135$ ($53.0/46.1\%$) | \textbf{$+0.236$ ($38.3\%$)}; $\nu$: $+0.084/+0.239$ ($45.8/40.7\%$) | \textbf{$+0.244$ ($32.9\%$)}; $\rho$: $+0.021/+0.057$ ($51.8/44.4\%$) | \textbf{$+0.208$ ($45.0\%$)} \\
+    6-Class $\Delta r(\Psi - \text{1-param base})$ ($47$ / $46$) & vs.\ $K/G$: $[-0.349,+1.083]$ / $[-0.131,+1.239]$; vs.\ $\nu$: $[-0.229,+1.196]$ / $[+0.089,+1.381]$; vs.\ $\rho$: $[-0.242,+1.014]$ / $[-0.016,+1.136]$ \\
+    \bottomrule
+  \end{tabularx}
 \end{table}
 
 \paragraph{Molecular Projection and Coordination-Cutoff Sensitivity Analysis ($6$ Organic Liquids).}
@@ -316,9 +333,10 @@ Table~\ref{tab:umlip} and Fig.~\ref{fig:fig3}a evaluate cross-protocol robustnes
   \centering
   \caption{\textbf{Cross-architecture robustness (independent melt-quenches; replayed from archived per-material summary files by \texttt{replay\_all\_tables\_and\_stats.py --test}) and observed finite-difference Jacobian curl audit.}}
   \label{tab:umlip}
-  \small
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{@{}lrrrr@{}}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.14\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}X@{}}
     \toprule
     Architecture Comparison ($n$) & Raw $G_{\mathrm{aff}}$ ARD (Med / Max) & $R_\lambda^{(H)}$ ($r$ / Med.\ ARD) & Full $\Psi$ or $\Lambda_{\mathrm{DW},0.05}$ ($r$ / $\rho$) & Observed $\eta_{\mathrm{curl}}$ (Med [Range]) / Complex Eigs \\
     \midrule
@@ -328,9 +346,8 @@ Table~\ref{tab:umlip} and Fig.~\ref{fig:fig3}a evaluate cross-protocol robustnes
     \texttt{Orb-v3-Cons} vs.\ \texttt{MACE-MP-0} ($n=8$) & --- & $+0.969$ / --- & --- & --- \\
     \textbf{\texttt{Orb-v3-Direct} (non-cons., $n=8$)} & --- & --- & --- & \textbf{$0.0356$ [$0.0257$--$0.1157$] / $39.3\%$ [$29.9$--$76.3\%$]} \\
     \bottomrule
-    \multicolumn{5}{l}{\footnotesize $^\dagger$Observed finite-difference Jacobian asymmetries ($\eta_{\mathrm{curl}} = \|\frac{1}{2}(J - J^\top)\|_F/\|J\|_F$; complex threshold $|\mathrm{Im}(\lambda)| > 10^{-3}\,\mathrm{median}(\mathrm{Re}(\lambda_+))$). Because \texttt{Orb-v3-Cons} (fp32 FD; max $40.0\%$ complex on $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$) and \texttt{CHGNet} were not benchmarked on matched coordinates against an exact energy-Hessian, we report these strictly as observed FD asymmetries without attributing them quantitatively to a numerical noise floor.}
-  \end{tabular}%
-  }
+  \end{tabularx}
+  \par\smallskip\noindent\parbox{\textwidth}{\footnotesize\raggedright $^\dagger$Observed finite-difference Jacobian asymmetries ($\eta_{\mathrm{curl}} = \|\frac{1}{2}(J - J^\top)\|_F/\|J\|_F$; complex threshold $|\mathrm{Im}(\lambda)| > 10^{-3}\,\mathrm{median}(\mathrm{Re}(\lambda_+))$). Because \texttt{Orb-v3-Cons} (fp32 FD; max $40.0\%$ complex on $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$) and \texttt{CHGNet} were not benchmarked on matched coordinates against an exact energy-Hessian, we report these strictly as observed FD asymmetries without attributing them quantitatively to a numerical noise floor.}
 \end{table}
 
 Evaluating the central finite-difference force Jacobian $J$ via $\eta_{\mathrm{curl}} \equiv \|\frac{1}{2}(J - J^\top)\|_F / \|J\|_F$ and counting complex eigenvalues with $|\mathrm{Im}(\lambda)| > 10^{-3}\,\mathrm{median}(\mathrm{Re}(\lambda_+))$, non-conservative direct-force \texttt{Orb-v3-Direct} produces observed $\eta_{\mathrm{curl}}$ median $0.0356$ (range $0.0257$--$0.1157$, max on $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$) and $39.26\%$ median ($29.93\%$--$76.30\%$ range: $76.30\%$ $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$, $64.44\%$ $\mathrm{GeSe}_2$, $62.22\%$ $\mathrm{Cu}_{50}\mathrm{Zr}_{50}$) complex Jacobian eigenvalues, compared with $0.0\%$ for conservative \texttt{MatterSim-v1} ($\eta_{\mathrm{curl}} = 8\times 10^{-5}$), observed FD median $\eta_{\mathrm{curl}} = 0.0108$ (range $0.0027$--$0.0213$) for \texttt{CHGNet v0.3.0}, and observed fp32 FD median $\eta_{\mathrm{curl}} = 0.0237$ (range $0.0187$--$0.0424$) and $11.02\%$ median ($4.44\%$--$40.00\%$ range, max $40.00\%$ on $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$) complex eigenvalues for \texttt{Orb-v3-Cons} (Fig.~\ref{fig:fig3}b). Because finite-difference \texttt{Orb-v3-Cons} and \texttt{CHGNet} runs were not benchmarked on identical coordinates against an exact autodiff energy-Hessian, we report these strictly as observed FD asymmetries and note that a smooth conservative force field with exact Hessian evaluation is required to interpret the force Jacobian as a symmetric physical PES Hessian without discretization contamination.
@@ -363,33 +380,35 @@ Our $14$-melt finite-$T$ suite ($70$ state points, $672$ trajectories; Table~\re
   \centering
   \caption{\textbf{Finite-$T$ MD conditions ($N$, $L/2$, $T_{\mathrm{hi}}/T_m$, $T_{\mathrm{lo}}/T_m$, $t/\tau_\alpha$ at both endpoints; $3.6\,\mathrm{ps}$ trajectory with $1.8\,\mathrm{ps}$ max analyzed $F_s$ lag), $5$-$T$ single-configuration working-model basin-modulus OLS slopes ($\pm$ SE), untuned zero-bandwidth ($r_c = 0$) species-standardized pooled Spearman propensity, and descriptive bandwidth-capped ($r_c \le L/2$) in-sample smoothing across all $14$ real melts ($672$ trajectories, $\tau = 2.0\,\mathrm{ps}$; summary-replay verified by \texttt{replay\_all\_tables\_and\_stats.py --test}).} Model-dependent $t/\tau_\alpha$ strata ($39/70$ state points, incl.\ all $11$ cold endpoints in B+C and all $6$ hot endpoints in B, have $\tau_\alpha > 1.8\,\mathrm{ps}$ extrapolated beyond the $1.8\,\mathrm{ps}$ lag window): \textbf{B} = model-extrapolated $t/\tau_\alpha \le 1$ at both ($n=6$), \textbf{C} = crosses below $\tau_\alpha$ at cold endpoint ($n=5$; boundary case $\mathrm{GeO}_2$ at $0.99$; B+C $= 11$, excl.\ $\mathrm{GeO}_2$: $n=10$, $0.293 \to 0.356$, $p=0.1055$), \textbf{P} = directly observed $t/\tau_\alpha > 1$ at both ($n=3$). The all-$14$ fixed-lag comparison does not depend on stratification.}
   \label{tab:phase2}
-  \small
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{@{}llrrrrrrrrr@{}}
+  \scriptsize
+  \setlength{\tabcolsep}{1.7pt}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{@{}lcrrrrrrrrr@{}}
     \toprule
-    Material ($N$, $L/2$ \AA) & Reg. & $m_{\mathrm{exp}}$ & $T_{\mathrm{hi}}/T_m$ & $T_{\mathrm{lo}}/T_m$ & $t/\tau_\alpha$ ($T_{\mathrm{hi}}\!\to\!T_{\mathrm{lo}}$) & $\beta_{G_{\mathrm{aff}}}$ & $\beta_{G_{\mathrm{rel}}} \pm \mathrm{SE}$ & $\rho_{\mathrm{ws}}(0)$ ($T_{\mathrm{hi}}\!\to\!T_{\mathrm{lo}}$) & $\rho_{\mathrm{ws}}(r_c\!\le\!L/2)$ ($T_{\mathrm{hi}}\!\to\!T_{\mathrm{lo}}$) & $r_c^*/r_1$ ($T_{\mathrm{lo}}$) \\
+    \begin{tabular}[b]{@{}l@{}}Material\\($N$, $L/2$ \AA)\end{tabular} & Reg. & $m_{\mathrm{exp}}$ & \begin{tabular}[b]{@{}r@{}}$T_{\mathrm{hi}}$\\$/T_m$\end{tabular} & \begin{tabular}[b]{@{}r@{}}$T_{\mathrm{lo}}$\\$/T_m$\end{tabular} & \begin{tabular}[b]{@{}r@{}}$t/\tau_\alpha$\\($T_{\mathrm{hi}}\!\to\!T_{\mathrm{lo}}$)\end{tabular} & $\beta_{G_{\mathrm{aff}}}$ & \begin{tabular}[b]{@{}r@{}}$\beta_{G_{\mathrm{rel}}}$\\$\pm\,\mathrm{SE}$\end{tabular} & \begin{tabular}[b]{@{}r@{}}$\rho_{\mathrm{ws}}(0)$\\($T_{\mathrm{hi}}\!\to\!T_{\mathrm{lo}}$)\end{tabular} & \begin{tabular}[b]{@{}r@{}}$\rho_{\mathrm{ws}}(r_c\!\le\!L/2)$\\($T_{\mathrm{hi}}\!\to\!T_{\mathrm{lo}}$)\end{tabular} & \begin{tabular}[b]{@{}r@{}}$r_c^*/r_1$\\($T_{\mathrm{lo}}$)\end{tabular} \\
     \midrule
-    $\mathrm{SiO}_2$ ($180, 6.98$) & B & $20$ & $1.35$ & $1.05$ & $0.85 \to 0.47$ & $+0.103$ & $+0.12 \pm 0.20$ & $+0.470 \to +0.380$ & $+0.470 \to +0.402$ & $0.94$ \\
-    $\mathrm{GeO}_2$ ($180, 7.09$) & C & $20$ & $1.35$ & $1.05$ & $3.96 \to 0.99$ & $+0.136$ & $+0.03 \pm 0.51$ & $+0.193 \to +0.259$ & $+0.193 \to +0.259$ & $0.00$ \\
-    $\mathrm{BeF}_2$ ($180, 6.65$) & B & $24$ & $1.35$ & $1.05$ & $0.68 \to 0.44$ & $-0.004$ & $+0.28 \pm 0.24$ & $+0.366 \to +0.312$ & $+0.366 \to +0.312$ & $0.00$ \\
-    $\mathrm{ZnCl}_2$ ($180, 8.56$) & B & $30$ & $1.20$ & $0.86$ & $0.95 \to 0.54$ & $-0.031$ & $-0.28 \pm 0.16$ & $+0.340 \to +0.365$ & $+0.345 \to +0.365$ & $0.00$ \\
-    $\mathrm{GeSe}_2$ ($180, 8.71$) & P & $31$ & $1.35$ & $1.05$ & $6.85 \to 4.39$ & $+0.147$ & $+1.07 \pm 1.59$ & $+0.114 \to +0.179$ & $+0.175 \to +0.179$ & $0.00$ \\
-    $\mathrm{B}_2\mathrm{O}_3$ ($180, 6.56$) & B & $32$ & $1.35$ & $1.05$ & $0.93 \to 0.53$ & $+0.059$ & $-0.62 \pm 0.68$ & $+0.032 \to +0.097$ & $+0.032 \to +0.317$ & $4.46$ \\
-    $\mathrm{Pd}_{40}\mathrm{Ni}_{40}\mathrm{P}_{20}$ ($180, 6.61$) & B & $41$ & $1.20$ & $0.86$ & $0.54 \to 0.32$ & $-0.055$ & $+0.19 \pm 0.33$ & $+0.337 \to +0.424$ & $+0.337 \to +0.453$ & $0.68$ \\
-    $\mathrm{Na}_2\mathrm{Si}_2\mathrm{O}_5$ ($180, 6.72$) & B & $45$ & $1.20$ & $0.86$ & $0.78 \to 0.50$ & $+0.012$ & $-0.08 \pm 0.28$ & $+0.134 \to +0.418$ & $+0.134 \to +0.496$ & $0.93$ \\
-    $\mathrm{Cu}_{50}\mathrm{Zr}_{50}$ ($180, 7.32$) & C & $62$ & $1.20$ & $0.86$ & $1.18 \to 0.58$ & $+0.014$ & $+0.54 \pm 0.23$ & $+0.249 \to +0.483$ & $+0.249 \to +0.483$ & $0.00$ \\
-    $\mathrm{Ni}_{80}\mathrm{P}_{20}$ ($180, 6.31$) & C & $68$ & $1.35$ & $1.05$ & $1.16 \to 0.89$ & $+0.010$ & $-0.15 \pm 0.31$ & $+0.049 \to +0.137$ & $+0.049 \to +0.277$ & $2.79$ \\
-    $\mathrm{CaAl}_2\mathrm{O}_4$ ($182, 6.65$) & C & $73$ & $1.20$ & $0.86$ & $2.62 \to 0.58$ & $+0.013$ & $+0.73 \pm 0.14$ & $+0.079 \to +0.254$ & $+0.079 \to +0.254$ & $0.00$ \\
-    $\mathrm{CKN}$ ($179, 6.89$) & C & $93$ & $1.42$ & $1.12$ & $1.42 \to 0.85$ & $-0.006$ & $-0.02 \pm 0.23$ & $+0.356 \to +0.346$ & $+0.356 \to +0.413$ & $1.98$ \\
-    $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$ ($180, 8.99$) & P & $90$ & $1.35$ & $1.05$ & $4.63 \to 3.33$ & $+0.108$ & $\text{marg.}^\dagger$ & $+0.059 \to +0.042$ & $+0.132 \to +0.086$ & $0.91$ \\
-    $\mathrm{GeTe}$ ($180, 8.74$) & P & $131$ & $1.20$ & $0.86$ & $5.21 \to 3.19$ & $+0.103$ & $-0.03 \pm 0.49$ & $+0.008 \to +0.022$ & $+0.072 \to +0.028$ & $0.57$ \\
-    \midrule
-    \multicolumn{11}{l}{\footnotesize \textbf{All $14$ melts (fixed $\tau=2\,\mathrm{ps}$):} untuned $r_c=0$ med.\ $0.163 \to 0.285$ ($+74.7\%$, working-model $p=0.0419$, $p_{\mathrm{Holm}}=0.1675$); descr.\ $r_c \le L/2$ med.\ $0.184 \to 0.315$.} \\
-    \multicolumn{11}{l}{\footnotesize \textbf{Below $\tau_\alpha$ at cold endpoint (B+C, $n=11$):} untuned $r_c=0$ med.\ $0.249 \to 0.346$ (working-model $p=0.0674$, $p_{\mathrm{Holm}}=0.2021$); descr.\ $r_c \le L/2$ med.\ $0.249 \to 0.365$.} \\
-    \multicolumn{11}{l}{\footnotesize \textbf{Below $\tau_\alpha$ at both endpoints (B, $n=6$):} untuned $r_c=0$ med.\ $0.339 \to 0.372$ (working-model $p=0.5625$, $p_{\mathrm{Holm}}=0.6250$); descr.\ $r_c \le L/2$ med.\ $0.341 \to 0.384$ (working-model $p=0.3125$, $p_{\mathrm{Holm}}=0.6250$). $^\dagger G_{\mathrm{rel}}^{\mathrm{IS}}=-0.081\,\mathrm{GPa}$ at $T_{\max}=1378.0\,\mathrm{K}$ ($+0.253\,\mathrm{GPa}$ at $T_{\mathrm{hi}}=1200.2\,\mathrm{K}$; $4$-point positive-$G_{\mathrm{rel}}$ fit $+3.99 \pm 3.55$).} \\
+    $\mathrm{SiO}_2$ ($180, 6.98$) & B & $20$ & $1.35$ & $1.05$ & $0.85\!\to\!0.47$ & $+0.103$ & $+0.12\!\pm\!0.20$ & $+0.470\!\to\!+0.380$ & $+0.470\!\to\!+0.402$ & $0.94$ \\
+    $\mathrm{GeO}_2$ ($180, 7.09$) & C & $20$ & $1.35$ & $1.05$ & $3.96\!\to\!0.99$ & $+0.136$ & $+0.03\!\pm\!0.51$ & $+0.193\!\to\!+0.259$ & $+0.193\!\to\!+0.259$ & $0.00$ \\
+    $\mathrm{BeF}_2$ ($180, 6.65$) & B & $24$ & $1.35$ & $1.05$ & $0.68\!\to\!0.44$ & $-0.004$ & $+0.28\!\pm\!0.24$ & $+0.366\!\to\!+0.312$ & $+0.366\!\to\!+0.312$ & $0.00$ \\
+    $\mathrm{ZnCl}_2$ ($180, 8.56$) & B & $30$ & $1.20$ & $0.86$ & $0.95\!\to\!0.54$ & $-0.031$ & $-0.28\!\pm\!0.16$ & $+0.340\!\to\!+0.365$ & $+0.345\!\to\!+0.365$ & $0.00$ \\
+    $\mathrm{GeSe}_2$ ($180, 8.71$) & P & $31$ & $1.35$ & $1.05$ & $6.85\!\to\!4.39$ & $+0.147$ & $+1.07\!\pm\!1.59$ & $+0.114\!\to\!+0.179$ & $+0.175\!\to\!+0.179$ & $0.00$ \\
+    $\mathrm{B}_2\mathrm{O}_3$ ($180, 6.56$) & B & $32$ & $1.35$ & $1.05$ & $0.93\!\to\!0.53$ & $+0.059$ & $-0.62\!\pm\!0.68$ & $+0.032\!\to\!+0.097$ & $+0.032\!\to\!+0.317$ & $4.46$ \\
+    $\mathrm{Pd}_{40}\mathrm{Ni}_{40}\mathrm{P}_{20}$ ($180, 6.61$) & B & $41$ & $1.20$ & $0.86$ & $0.54\!\to\!0.32$ & $-0.055$ & $+0.19\!\pm\!0.33$ & $+0.337\!\to\!+0.424$ & $+0.337\!\to\!+0.453$ & $0.68$ \\
+    $\mathrm{Na}_2\mathrm{Si}_2\mathrm{O}_5$ ($180, 6.72$) & B & $45$ & $1.20$ & $0.86$ & $0.78\!\to\!0.50$ & $+0.012$ & $-0.08\!\pm\!0.28$ & $+0.134\!\to\!+0.418$ & $+0.134\!\to\!+0.496$ & $0.93$ \\
+    $\mathrm{Cu}_{50}\mathrm{Zr}_{50}$ ($180, 7.32$) & C & $62$ & $1.20$ & $0.86$ & $1.18\!\to\!0.58$ & $+0.014$ & $+0.54\!\pm\!0.23$ & $+0.249\!\to\!+0.483$ & $+0.249\!\to\!+0.483$ & $0.00$ \\
+    $\mathrm{Ni}_{80}\mathrm{P}_{20}$ ($180, 6.31$) & C & $68$ & $1.35$ & $1.05$ & $1.16\!\to\!0.89$ & $+0.010$ & $-0.15\!\pm\!0.31$ & $+0.049\!\to\!+0.137$ & $+0.049\!\to\!+0.277$ & $2.79$ \\
+    $\mathrm{CaAl}_2\mathrm{O}_4$ ($182, 6.65$) & C & $73$ & $1.20$ & $0.86$ & $2.62\!\to\!0.58$ & $+0.013$ & $+0.73\!\pm\!0.14$ & $+0.079\!\to\!+0.254$ & $+0.079\!\to\!+0.254$ & $0.00$ \\
+    $\mathrm{CKN}$ ($179, 6.89$) & C & $93$ & $1.42$ & $1.12$ & $1.42\!\to\!0.85$ & $-0.006$ & $-0.02\!\pm\!0.23$ & $+0.356\!\to\!+0.346$ & $+0.356\!\to\!+0.413$ & $1.98$ \\
+    $\mathrm{Ge}_2\mathrm{Sb}_2\mathrm{Te}_5$ ($180, 8.99$) & P & $90$ & $1.35$ & $1.05$ & $4.63\!\to\!3.33$ & $+0.108$ & $\text{marg.}^\dagger$ & $+0.059\!\to\!+0.042$ & $+0.132\!\to\!+0.086$ & $0.91$ \\
+    $\mathrm{GeTe}$ ($180, 8.74$) & P & $131$ & $1.20$ & $0.86$ & $5.21\!\to\!3.19$ & $+0.103$ & $-0.03\!\pm\!0.49$ & $+0.008\!\to\!+0.022$ & $+0.072\!\to\!+0.028$ & $0.57$ \\
     \bottomrule
-  \end{tabular}%
-  }
+  \end{tabular}
+  \par\smallskip\noindent\parbox{\textwidth}{\footnotesize\raggedright
+    \textbf{All $14$ melts (fixed $\tau=2\,\mathrm{ps}$):} untuned $r_c=0$ med.\ $0.163 \to 0.285$ ($+74.7\%$, working-model $p=0.0419$, $p_{\mathrm{Holm}}=0.1675$); descr.\ $r_c \le L/2$ med.\ $0.184 \to 0.315$.\par
+    \smallskip
+    \textbf{Below $\tau_\alpha$ at cold endpoint (B+C, $n=11$):} untuned $r_c=0$ med.\ $0.249 \to 0.346$ (working-model $p=0.0674$, $p_{\mathrm{Holm}}=0.2021$); descr.\ $r_c \le L/2$ med.\ $0.249 \to 0.365$.\par
+    \smallskip
+    \textbf{Below $\tau_\alpha$ at both endpoints (B, $n=6$):} untuned $r_c=0$ med.\ $0.339 \to 0.372$ (working-model $p=0.5625$, $p_{\mathrm{Holm}}=0.6250$); descr.\ $r_c \le L/2$ med.\ $0.341 \to 0.384$ (working-model $p=0.3125$, $p_{\mathrm{Holm}}=0.6250$). $^\dagger G_{\mathrm{rel}}^{\mathrm{IS}}=-0.081\,\mathrm{GPa}$ at $T_{\max}=1378.0\,\mathrm{K}$ ($+0.253\,\mathrm{GPa}$ at $T_{\mathrm{hi}}=1200.2\,\mathrm{K}$; $4$-point positive-$G_{\mathrm{rel}}$ fit $+3.99 \pm 3.55$).}
 \end{table}
 
 \section{Discussion, Scope, and Open Questions}
